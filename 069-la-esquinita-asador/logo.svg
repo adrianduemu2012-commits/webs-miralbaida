@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="La Esquinita &amp; Asador">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3b2f27; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3b2f27; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a332e; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a332e; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f6eadf" stroke="#d9a87a" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3b2f27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v6M6 4v3a2 2 0 004 0V4M16 4v16M16 4a3 3 0 013 3v4h-3"/><path d="M8 10v10"/></g></g>
+  <circle cx="37" cy="45" r="34" fill="#f3ece6" stroke="#3a332e" stroke-width="1.2"/><circle cx="37" cy="45" r="30" fill="none" stroke="#3a332e" stroke-width=".8"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a332e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v6M6 4v3a2 2 0 004 0V4M16 4v16M16 4a3 3 0 013 3v4h-3"/><path d="M8 10v10"/></g></g>
   <text class="n" x="86" y="48">La Esquinita &amp; Asador</text>
   <text class="s" x="86" y="66">BAR</text>
 </svg>

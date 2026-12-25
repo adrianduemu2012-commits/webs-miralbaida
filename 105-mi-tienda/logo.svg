@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="MI TIENDA">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a3325; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a3325; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #2a3837; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2a3837; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f8f1df" stroke="#e6c98f" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a3325" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a2 2 0 1 1 2-2"/><path d="M12 8l8.5 8.5c.8.8.3 2.2-.8 2.2H4.3c-1.1 0-1.6-1.4-.8-2.2Z"/></g></g>
+  <circle cx="37" cy="45" r="34" fill="#e5f1f0" stroke="#2a3837" stroke-width="1.2"/><circle cx="37" cy="45" r="30" fill="none" stroke="#2a3837" stroke-width=".8"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2a3837" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8a2 2 0 1 1 2-2"/><path d="M12 8l8.5 8.5c.8.8.3 2.2-.8 2.2H4.3c-1.1 0-1.6-1.4-.8-2.2Z"/></g></g>
   <text class="n" x="86" y="48">MI TIENDA</text>
   <text class="s" x="86" y="66">TIENDA DE ROPA</text>
 </svg>

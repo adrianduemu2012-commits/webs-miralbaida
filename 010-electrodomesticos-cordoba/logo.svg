@@ -3,7 +3,7 @@
     .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a332e; }
     .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a332e; letter-spacing: 1.63px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f3ece6" stroke="#cdb8a3" stroke-width="1.5"/>
+  <circle cx="38" cy="45" r="37" fill="#cdb8a3" opacity=".28"/><circle cx="37" cy="45" r="31" fill="#f3ece6"/>
   <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a332e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l8-6 8 6"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></g></g>
   <text class="n" x="86" y="38">Electrodomésticos</text><text class="n" x="86" y="60">Córdoba</text>
   <text class="s" x="86" y="78">TIENDA DE ARTÍCULOS PARA EL HOGAR</text>

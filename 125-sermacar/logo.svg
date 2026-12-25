@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Sermacar">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #28343a; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #28343a; letter-spacing: 1.1px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #24303d; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #24303d; letter-spacing: 1.1px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#e3eef3" stroke="#93b7c8" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#28343a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6.5a4.5 4.5 0 0 1-5.8 4.3L7 18a2 2 0 1 1-2.8-2.8l7.2-7.2A4.5 4.5 0 0 1 16.7 2L14 4.7l1.3 2 2 1.3L20 5.3c.1.4.1.8 0 1.2Z"/></g></g>
+  <rect x="7" y="15" width="64" height="64" rx="12" fill="#24303d"/><rect x="1" y="8" width="67" height="67" rx="16" fill="#a9c8e6" stroke="#24303d" stroke-width="2"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#24303d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6.5a4.5 4.5 0 0 1-5.8 4.3L7 18a2 2 0 1 1-2.8-2.8l7.2-7.2A4.5 4.5 0 0 1 16.7 2L14 4.7l1.3 2 2 1.3L20 5.3c.1.4.1.8 0 1.2Z"/></g></g>
   <text class="n" x="86" y="48">Sermacar</text>
   <text class="s" x="86" y="66">TALLER DE REPARACIÓN DE AUTOMÓVILES</text>
 </svg>

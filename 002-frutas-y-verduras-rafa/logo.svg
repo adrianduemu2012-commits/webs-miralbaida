@@ -3,7 +3,7 @@
     .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #33382b; }
     .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #33382b; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eef3e5" stroke="#b9c99a" stroke-width="1.5"/>
+  <circle cx="37" cy="45" r="32" fill="#eef3e5"/>
   <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#33382b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="6"/><path d="M12 8c0-2 .8-3.5 2.5-4.5"/><path d="M12 5.5c-1.2-.8-2.6-1-4-.5 0 1.6.8 2.8 2.2 3.5"/></g></g>
   <text class="n" x="86" y="38">Frutas Y Verduras</text><text class="n" x="86" y="60">Rafa</text>
   <text class="s" x="86" y="78">FRUTERÍA</text>

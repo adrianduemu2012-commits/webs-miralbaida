@@ -3,7 +3,7 @@
     .n { font: 700 17px Georgia, 'Times New Roman', Times, serif; fill: #3a3325; }
     .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a3325; letter-spacing: 2.17px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f8f1df" stroke="#e6c98f" stroke-width="1.5"/>
+  <rect x="4" y="12" width="66" height="66" rx="26" fill="#f8f1df" transform="rotate(-6 37 45)"/><circle cx="63" cy="69" r="8" fill="#e6c98f" opacity=".7"/>
   <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a3325" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6c2.5-1 5.5-1 8 1v13c-2.5-2-5.5-2-8-1ZM20 6c-2.5-1-5.5-1-8 1v13c2.5-2 5.5-2 8-1Z"/></g></g>
   <text class="n" x="86" y="38">Centro Privado De Educación</text><text class="n" x="86" y="60">Infantil Los Compis</text>
   <text class="s" x="86" y="78">CENTRO DE EDUCACIÓN PREESCOLAR</text>

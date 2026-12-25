@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="IMPORTACIONES Y EXPORTACIONES ROUMAK ESPAÑA S.L.">
   <defs><style>
-    .n { font: 700 17px Georgia, 'Times New Roman', Times, serif; fill: #2f3440; }
-    .s { font: 700 8px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2f3440; letter-spacing: 0.93px; }
+    .n { font: 700 17px Georgia, 'Times New Roman', Times, serif; fill: #3a2d34; }
+    .s { font: 700 8px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a2d34; letter-spacing: 0.93px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eaedf3" stroke="#aebbd1" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2f3440" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="2"/><path d="M9 8V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V8M4 13h16"/></g></g>
+  <line x1="79" y1="16" x2="79" y2="74" stroke="#3a2d34" stroke-width="1.2"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a2d34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="2"/><path d="M9 8V6.5A1.5 1.5 0 0 1 10.5 5h3A1.5 1.5 0 0 1 15 6.5V8M4 13h16"/></g></g>
   <text class="n" x="86" y="30">IMPORTACIONES Y</text><text class="n" x="86" y="49">EXPORTACIONES ROUMAK</text><text class="n" x="86" y="68">ESPAÑA S.L.</text>
   <text class="s" x="86" y="82">EMPRESA DE IMPORTACIÓN Y EXPORTACIÓN</text>
 </svg>

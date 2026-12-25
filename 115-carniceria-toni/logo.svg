@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Carnicería Toñi">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #33382b; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #33382b; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a332e; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a332e; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eef3e5" stroke="#b9c99a" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#33382b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="11.5" cy="12.5" rx="6.5" ry="5"/><path d="M18 12.5h3M19.5 10.5v4M11.5 10c1.5 1 3 1 4.5 0"/></g></g>
+  <path d="M3 21V11h13M57 11h13v11M70 69v11H57M17 80H3V69" fill="none" stroke="#3a332e" stroke-width="1.6"/><rect x="18" y="30" width="38" height="30" fill="#f3ece6" opacity=".5"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a332e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="11.5" cy="12.5" rx="6.5" ry="5"/><path d="M18 12.5h3M19.5 10.5v4M11.5 10c1.5 1 3 1 4.5 0"/></g></g>
   <text class="n" x="86" y="48">Carnicería Toñi</text>
   <text class="s" x="86" y="66">CARNICERÍA</text>
 </svg>

@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Panadería La Catalana, 1890">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3b2f27; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3b2f27; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #2f382c; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2f382c; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f6eadf" stroke="#d9a87a" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3b2f27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13c0-3.5 3-6 8-6s8 2.5 8 6c0 2-1.5 3.5-4 3.5H8c-2.5 0-4-1.5-4-3.5Z"/><path d="M9 10.5l2 3M12.5 9.5l2 3M16 10l1.5 2.5"/></g></g>
+  <circle cx="38" cy="45" r="37" fill="#a8c3a0" opacity=".28"/><circle cx="37" cy="45" r="31" fill="#eaf1e7"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2f382c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13c0-3.5 3-6 8-6s8 2.5 8 6c0 2-1.5 3.5-4 3.5H8c-2.5 0-4-1.5-4-3.5Z"/><path d="M9 10.5l2 3M12.5 9.5l2 3M16 10l1.5 2.5"/></g></g>
   <text class="n" x="86" y="38">Panadería La Catalana,</text><text class="n" x="86" y="60">1890</text>
   <text class="s" x="86" y="78">PANADERÍA</text>
 </svg>

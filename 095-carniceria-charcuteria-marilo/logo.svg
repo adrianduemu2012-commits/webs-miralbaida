@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Carnicería Charcutería Marilo">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #33382b; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #33382b; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a3120; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a3120; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eef3e5" stroke="#b9c99a" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#33382b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="11.5" cy="12.5" rx="6.5" ry="5"/><path d="M18 12.5h3M19.5 10.5v4M11.5 10c1.5 1 3 1 4.5 0"/></g></g>
+  <circle cx="37" cy="45" r="29" fill="none" stroke="#3a3120" stroke-width="1.2"/><line x1="2" y1="81" x2="72" y2="81" stroke="#3a3120" stroke-width="1"/><line x1="2" y1="77" x2="72" y2="77" stroke="#3a3120" stroke-width=".6"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a3120" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="11.5" cy="12.5" rx="6.5" ry="5"/><path d="M18 12.5h3M19.5 10.5v4M11.5 10c1.5 1 3 1 4.5 0"/></g></g>
   <text class="n" x="86" y="38">Carnicería Charcutería</text><text class="n" x="86" y="60">Marilo</text>
   <text class="s" x="86" y="78">CARNICERÍA</text>
 </svg>

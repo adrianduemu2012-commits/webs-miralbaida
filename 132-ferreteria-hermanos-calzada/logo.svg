@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Ferretería Hermanos Calzada">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a332d; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a332d; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #2f382c; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2f382c; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f1ebe4" stroke="#c9b29a" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a332d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l8.5-8.5M12 4l8 4-2 2-7-3.5Z"/><path d="M11 8l5 5"/></g></g>
+  <circle cx="30" cy="41" r="29" fill="#eaf1e7"/><circle cx="52" cy="58" r="23" fill="#a8c3a0" opacity=".72"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2f382c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l8.5-8.5M12 4l8 4-2 2-7-3.5Z"/><path d="M11 8l5 5"/></g></g>
   <text class="n" x="86" y="38">Ferretería Hermanos</text><text class="n" x="86" y="60">Calzada</text>
   <text class="s" x="86" y="78">FERRETERÍA</text>
 </svg>

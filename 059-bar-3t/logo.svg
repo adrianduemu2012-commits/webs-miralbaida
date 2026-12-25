@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Bar 3T">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3b2f27; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3b2f27; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a3325; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a3325; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f6eadf" stroke="#d9a87a" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3b2f27" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v6M6 4v3a2 2 0 004 0V4M16 4v16M16 4a3 3 0 013 3v4h-3"/><path d="M8 10v10"/></g></g>
+  <circle cx="37" cy="45" r="29" fill="none" stroke="#3a3325" stroke-width="1.2"/><line x1="2" y1="81" x2="72" y2="81" stroke="#3a3325" stroke-width="1"/><line x1="2" y1="77" x2="72" y2="77" stroke="#3a3325" stroke-width=".6"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a3325" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4v6M6 4v3a2 2 0 004 0V4M16 4v16M16 4a3 3 0 013 3v4h-3"/><path d="M8 10v10"/></g></g>
   <text class="n" x="86" y="48">Bar 3T</text>
   <text class="s" x="86" y="66">BAR</text>
 </svg>

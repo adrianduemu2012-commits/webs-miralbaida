@@ -3,7 +3,7 @@
     .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3d2e2c; }
     .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3d2e2c; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f2dfdb" stroke="#d8a7a0" stroke-width="1.5"/>
+  <circle cx="30" cy="41" r="29" fill="#f2dfdb"/><circle cx="52" cy="58" r="23" fill="#d8a7a0" opacity=".72"/>
   <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3d2e2c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8Z"/></g></g>
   <text class="n" x="86" y="38">Victoria Toledano</text><text class="n" x="86" y="60">Natural Beauty</text>
   <text class="s" x="86" y="78">CENTRO DE ESTÉTICA</text>

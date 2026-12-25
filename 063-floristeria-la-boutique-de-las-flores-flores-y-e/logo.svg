@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Floristería La Boutique de las Flores Flores y eventos">
   <defs><style>
-    .n { font: 700 18px Georgia, 'Times New Roman', Times, serif; fill: #3a2d34; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a2d34; letter-spacing: 2.2px; }
+    .n { font: 700 18px Georgia, 'Times New Roman', Times, serif; fill: #33382b; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #33382b; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f5e8ef" stroke="#d7a9c2" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a2d34" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="7" r="2.3"/><circle cx="16.5" cy="10" r="2.3"/><circle cx="15" cy="15.3" r="2.3"/><circle cx="9" cy="15.3" r="2.3"/><circle cx="7.5" cy="10" r="2.3"/></g></g>
+  <rect x="4" y="12" width="66" height="66" rx="3" fill="#eef3e5" stroke="#33382b" stroke-width="1.4"/><rect x="9" y="17" width="56" height="56" rx="2" fill="none" stroke="#b9c99a" stroke-width="1"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#33382b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><circle cx="12" cy="7" r="2.3"/><circle cx="16.5" cy="10" r="2.3"/><circle cx="15" cy="15.3" r="2.3"/><circle cx="9" cy="15.3" r="2.3"/><circle cx="7.5" cy="10" r="2.3"/></g></g>
   <text class="n" x="86" y="38">Floristería La Boutique de</text><text class="n" x="86" y="60">las Flores Flores y eventos</text>
   <text class="s" x="86" y="78">FLORISTERÍA</text>
 </svg>

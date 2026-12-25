@@ -3,7 +3,7 @@
     .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3a332d; }
     .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3a332d; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f1ebe4" stroke="#c9b29a" stroke-width="1.5"/>
+  <path d="M3 21V11h13M57 11h13v11M70 69v11H57M17 80H3V69" fill="none" stroke="#3a332d" stroke-width="1.6"/><rect x="18" y="30" width="38" height="30" fill="#f1ebe4" opacity=".5"/>
   <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3a332d" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19L19 4l1.5 1.5L6 20Z"/><path d="M8 15l1 1M11 12l1 1M14 9l1 1"/></g></g>
   <text class="n" x="86" y="48">Overland Córdoba</text>
   <text class="s" x="86" y="66">CARPINTERÍA</text>

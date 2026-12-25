@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Óptica Avenida">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #2a3837; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2a3837; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3d2c24; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3d2c24; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#e5f1f0" stroke="#9bc5c0" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2a3837" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="13" r="3.5"/><circle cx="16.5" cy="13" r="3.5"/><path d="M11 13h2M4 13l1.5-4.5h2M20 13l-1.5-4.5h-2"/></g></g>
+  <rect x="4" y="12" width="66" height="66" rx="3" fill="#fbece2" stroke="#3d2c24" stroke-width="1.4"/><rect x="9" y="17" width="56" height="56" rx="2" fill="none" stroke="#f0bfa3" stroke-width="1"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3d2c24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="13" r="3.5"/><circle cx="16.5" cy="13" r="3.5"/><path d="M11 13h2M4 13l1.5-4.5h2M20 13l-1.5-4.5h-2"/></g></g>
   <text class="n" x="86" y="48">Óptica Avenida</text>
   <text class="s" x="86" y="66">ÓPTICA</text>
 </svg>

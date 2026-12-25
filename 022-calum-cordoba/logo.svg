@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Calum Córdoba">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #2f382c; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2f382c; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3d2830; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3d2830; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eaf1e7" stroke="#a8c3a0" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2f382c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 8v8M4 10v4M17.5 8v8M20 10v4M6.5 12h11"/></g></g>
+  <circle cx="38" cy="45" r="37" fill="#e7aebd" opacity=".28"/><circle cx="37" cy="45" r="31" fill="#fae9ee"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3d2830" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 8v8M4 10v4M17.5 8v8M20 10v4M6.5 12h11"/></g></g>
   <text class="n" x="86" y="48">Calum Córdoba</text>
   <text class="s" x="86" y="66">ENTRENADOR PERSONAL</text>
 </svg>

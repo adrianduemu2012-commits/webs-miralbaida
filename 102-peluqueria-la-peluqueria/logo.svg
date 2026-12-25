@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Peluqueria, La Peluqueria">
   <defs><style>
-    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #3d2e2c; }
-    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #3d2e2c; letter-spacing: 2.2px; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #28343a; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #28343a; letter-spacing: 2.2px; }
   </style></defs>
-  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f2dfdb" stroke="#d8a7a0" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#3d2e2c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M9.8 9.2l4.4 5.6M14.2 9.2L9.8 14.8M12 12v7"/></g></g>
+  <rect x="4" y="12" width="66" height="66" rx="26" fill="#e3eef3" transform="rotate(-6 37 45)"/><circle cx="63" cy="69" r="8" fill="#93b7c8" opacity=".7"/>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#28343a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.5"/><circle cx="16" cy="8" r="2.5"/><path d="M9.8 9.2l4.4 5.6M14.2 9.2L9.8 14.8M12 12v7"/></g></g>
   <text class="n" x="86" y="38">Peluqueria, La</text><text class="n" x="86" y="60">Peluqueria</text>
   <text class="s" x="86" y="78">PELUQUERÍA</text>
 </svg>
