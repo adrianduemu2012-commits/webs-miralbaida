@@ -12,18 +12,19 @@
 <link rel="stylesheet" href="styles.css">
 <style>
   :root{--accent:#d9a87a;--accent-2:#f6eadf;--wash:#fcf8f4;--accent-deep:#3b2f27;}
-  .eyebrow,.hero-note span,.point-mark,.service-num{color:var(--accent-deep)}
+  .hero-note span,.point-mark{color:var(--accent-deep)}
   .hero-note span{background:var(--accent)}
 </style>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
 </head>
 <body>
+<a class="skip-link" href="#inicio">Saltar al contenido</a>
 <div class="progress" id="progressBar" aria-hidden="true"></div>
 
 <header class="site-header">
   <div class="nav container">
     <a class="brand" href="#inicio"><img class="brand-logo" src="logo.svg" alt="Logo de Rico Pan"></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg class="ico-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <nav class="nav-links" id="navLinks">
       <a href="#servicios">Servicios</a>
       <a href="#sobre">El local</a>
@@ -33,11 +34,10 @@
   </div>
 </header>
 
-<main id="inicio">
+<main id="inicio" tabindex="-1">
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-copy reveal">
-        <p class="eyebrow">Poniente Norte · Córdoba</p>
         <h1>Sabores de siempre, <em>servidos con cariño</em>.</h1>
         <p class="hero-lead">Un lugar de barrio donde apetece pararse: platos cuidados, buen café y el trato de los de toda la vida.</p>
         <div class="hero-actions">
@@ -53,9 +53,9 @@
           <div class="badge">Gastronomía y buen sabor</div>
         </div>
         <ul class="info-list">
-          <li><span class="ico">📍</span><div><strong>Dirección</strong>C. María la Talegona, 1, Poniente Nte., 14005 Córdoba</div></li>
-          <li><span class="ico">📞</span><div><strong>Teléfono</strong><a href="tel:+34957463151">957 46 31 51</a></div></li>
-          <li><span class="ico">🕒</span><div><strong>Horario</strong>Llámanos o escríbenos y te confirmamos el horario.</div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong>C. María la Talegona, 1, Poniente Nte., 14005 Córdoba</div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6.6 3.5h3l1.4 3.6-2 1.4a12.5 12.5 0 0 0 6.5 6.5l1.4-2 3.6 1.4v3a2 2 0 0 1-2.2 2C10.5 19.4 4.6 13.5 4.4 5.7a2 2 0 0 1 2.2-2.2Z"/></svg></span><div><strong>Teléfono</strong><a href="tel:+34957463151">957 46 31 51</a></div></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.3 2"/></svg></span><div><strong>Horario</strong>Llámanos o escríbenos y te confirmamos el horario.</div></li>
         </ul>
       </aside>
     </div>
@@ -75,30 +75,25 @@
   <section class="section" id="servicios">
     <div class="container">
       <div class="section-head reveal">
-        <p class="eyebrow">Lo que hacemos</p>
         <h2>Servicios para el <em>día a día</em></h2>
         <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
       </div>
       <div class="services-grid">
         <article class="service reveal d1">
-          <div class="service-num">01</div>
           <h3>Platos y raciones caseras</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Comida de siempre, hecha con calma y servida al momento.</p>
         </article>
         <article class="service reveal d2">
-          <div class="service-num">02</div>
           <h3>Desayunos y café de calidad</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Para empezar el día con un buen café y algo recién hecho.</p>
         </article>
         <article class="service reveal d3">
-          <div class="service-num">03</div>
           <h3>Pizzas y elaboraciones al momento</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Preparamos cada pedido cuando lo pides, sin darle vueltas.</p>
         </article>
         <article class="service reveal d4">
-          <div class="service-num">04</div>
           <h3>Pan y repostería artesana</h3>
-          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+          <p>Pan y dulces para llevar o para acompañar la sobremesa.</p>
         </article>
       </div>
     </div>
@@ -107,31 +102,30 @@
   <section class="section section-alt" id="sobre">
     <div class="container about-wrap">
       <div class="about-panel reveal">
-        <p class="eyebrow">Cerca de ti</p>
         <h2>Un sitio de barrio, <em>de confianza</em></h2>
         <p>Estamos en Poniente Norte, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
         <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
       </div>
       <div class="about-points">
           <div class="point reveal d1">
-            <div class="point-mark">1</div>
+            <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
               <h3>Entra y siéntete en casa</h3>
-              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+              <p>Pasa cuando te venga bien y echa un vistazo a lo que hay ese día.</p>
             </div>
           </div>
           <div class="point reveal d2">
-            <div class="point-mark">2</div>
+            <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
               <h3>Elige lo que te apetece</h3>
-              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+              <p>Pregúntanos por la carta o por lo que tengamos recién hecho.</p>
             </div>
           </div>
           <div class="point reveal d3">
-            <div class="point-mark">3</div>
+            <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
               <h3>Disfruta sin prisa</h3>
-              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+              <p>Comes en el local o lo preparas para llevar, como prefieras.</p>
             </div>
           </div>
       </div>
@@ -141,7 +135,6 @@
   <section class="section" id="contacto">
     <div class="container contact-wrap">
       <div class="contact-card reveal">
-        <p class="eyebrow">Contacto</p>
         <h2>Estamos <em>a un mensaje</em></h2>
         <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
         <div class="contact-actions">
@@ -157,7 +150,6 @@
 
       <div class="map-card reveal d2">
         <div>
-          <p class="eyebrow">Dónde estamos</p>
           <p class="big">Te esperamos en Poniente Norte</p>
           <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
         </div>
@@ -171,7 +163,7 @@
 
 <footer>
   <div class="container footer-row">
-    <p>© Rico Pan · C. María la Talegona, 1, Poniente Nte., 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.</span></p>
+    <p>© Rico Pan · C. María la Talegona, 1, Poniente Nte., 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: textos, fotos, servicios y logo se pueden adaptar.</span></span></p>
     <div class="footer-links">
       <a href="tel:+34957463151">Llamar</a>
       <a href="https://wa.me/34957463151" target="_blank" rel="noopener">WhatsApp</a>
