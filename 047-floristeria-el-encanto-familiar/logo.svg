@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Floristería El Encanto Familiar">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #3a2d34; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #3a2d34; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f5e8ef" stroke="#d7a9c2" stroke-width="1.5"/>
+  <path d="M12 8a2 2 0 104 0 2 2 0 00-4 0zm-4 2a2 2 0 104 0 2 2 0 00-4 0zm2 4a2 2 0 104 0 2 2 0 00-4 0zm4 0a2 2 0 104 0 2 2 0 00-4 0zm-1 4v3" fill="none" stroke="#3a2d34" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="38">Floristería El</text>
+  <text class="n" x="86" y="62">Encanto Familiar</text>
+  <text class="s" x="86" y="80">FLORISTERÍA</text>
+</svg>

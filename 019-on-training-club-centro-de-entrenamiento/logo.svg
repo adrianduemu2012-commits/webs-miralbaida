@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="ON Training CLUB - Centro de entrenamiento">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2f382c; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #2f382c; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eaf1e7" stroke="#a8c3a0" stroke-width="1.5"/>
+  <path d="M5 8h2v8H5V8zm12 0h2v8h-2V8zM7 10h10v4H7v-4z" fill="none" stroke="#2f382c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="38">ON Training CLUB</text>
+  <text class="n" x="86" y="62">- Centro de entre…</text>
+  <text class="s" x="86" y="80">GIMNASIO</text>
+</svg>

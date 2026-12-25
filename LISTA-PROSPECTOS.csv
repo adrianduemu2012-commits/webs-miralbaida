@@ -1,0 +1,151 @@
+#,Negocio,Categoría,Dirección,Teléfono,Km de Miralbaida,Carpeta web,WhatsApp
+1,Autoservicio Lola,Tienda de alimentación,"C. María la Talegona, Poniente Nte., 14005 Córdoba",645 48 98 87,0.07,001-autoservicio-lola,34645489887
+2,Frutas Y Verduras Rafa,Frutería,"C. María la Talegona, 2, Poniente Nte., 14005 Córdoba",651 84 01 35,0.07,002-frutas-y-verduras-rafa,34651840135
+3,Peluquería Canina Mis Consentidos,Peluquero de mascotas,"frente farmacia, C. María la Talegona, 1, Loc 16, Poniente Nte., 14005 Córdoba",681 98 29 93,0.07,003-peluqueria-canina-mis-consentidos,34681982993
+4,The Barber Studio,Barbería,"C. María la Talegona, 1, local13, Poniente Nte., 14005 Córdoba",684 17 52 80,0.07,004-the-barber-studio,34684175280
+5,TABERNA CASA DIEGO,"Restaurante, Bar, Taberna, Cafetería","C. María la Talegona, 9, Poniente Nte., 14005 Córdoba",610 61 48 72,0.08,005-taberna-casa-diego,34610614872
+6,Peluquería de Caballeros Yagüe,Peluquería,"C. María la Talegona, 27, Poniente Nte., 14005 Córdoba",691 75 28 14,0.11,006-peluqueria-de-caballeros-yague,34691752814
+7,Overland Córdoba,Carpintería,"C. Albolafia, Poniente Nte., 14005 Córdoba",656 26 65 86,0.12,007-overland-cordoba,34656266586
+8,J. L. PELUQUERO BARBERSHOP,Peluquería,"P.º de los Verdiales, Poniente Nte., 14005 Córdoba",635 09 38 09,0.2,008-j-l-peluquero-barbershop,34635093809
+9,Cayetano Hermán Carmona,Servicio de transporte de mercancías,"C. Barítono José M. Aguilar Blanco, 6, Poniente Nte., 14005 Córdoba",641 24 05 83,0.21,009-cayetano-herman-carmona,34641240583
+10,Electrodomésticos Córdoba,Tienda de artículos para el hogar,"Ntra. Sra. de Begoña, S / N, Poniente Nte., 14005 Córdoba",618 11 89 00,0.31,010-electrodomesticos-cordoba,34618118900
+11,LaColada Miralbaida,Lavandería de autoservicio,"Centro Comercial Miralbaida, Ntra. Sra. de Begoña, Poniente Nte., 14005 Córdoba",676 67 96 19,0.4,011-lacolada-miralbaida,34676679619
+12,PIZZERIA LA BUENA,Pizzería,"Antiguo CC MIRALBAIDA, 610099873, Poniente Nte., 14005 Córdoba",610 09 98 73,0.42,012-pizzeria-la-buena,34610099873
+13,IMPORTACIONES Y EXPORTACIONES ROUMAK ESPAÑA S.L.,Empresa de importación y exportación,"C. de las Lomas, 8, 1-4, Poniente Nte., 14005 Córdoba",699 39 24 86,0.48,013-importaciones-y-exportaciones-roumak-espana-s-l,34699392486
+14,Panadería Naty,Panadería,"C. Centro de Salud, Poniente Nte., 14005 Córdoba",633 07 06 94,0.56,014-panaderia-naty,34633070694
+15,Peluqueria Manu Lopez,Peluquería,"C. Centro de Salud, 2, Poniente Nte., 14005 Córdoba",685 25 63 58,0.57,015-peluqueria-manu-lopez,34685256358
+16,Los Curritos Bar,Bar restaurante,"Calle del campo , entre c agua salud 14005, 14005 Córdoba",670 57 14 05,0.58,016-los-curritos-bar,34670571405
+17,Pau Estilistas,Peluquería,"Av. Isla Fuerteventura, 62, Noroeste, 14011 Córdoba",627 86 81 04,0.66,017-pau-estilistas,34627868104
+18,Nüwa Café Córdoba,Bar,"C. Carril de los Toros, 9, 14011 Córdoba",624 40 70 14,0.73,018-nuwa-cafe-cordoba,34624407014
+19,ON Training CLUB - Centro de entrenamiento,Gimnasio,"Av. Donantes de Órganos, 19, Edif Asbel. Local Bajo, 14005 Córdoba",699 01 36 17,0.81,019-on-training-club-centro-de-entrenamiento,34699013617
+20,Talleres Serván,Taller mecánico,"Isla Gomera, Noroeste, 14011 Córdoba",618 84 70 47,0.87,020-talleres-servan,34618847047
+21,CIVET,Veterinario,"C. Isla Alegranza, 5, Noroeste, 14011 Córdoba",655 49 29 30,0.88,021-civet,34655492930
+22,Calum Córdoba,Entrenador personal,"C. Isla Alegranza, 4, Noroeste, 14011 Córdoba",687 13 02 55,0.94,022-calum-cordoba,34687130255
+23,Alex's Barber,Barbería,"C. Isla Madeira, Noroeste, 14011 Córdoba",664 14 86 28,1.21,023-alex-s-barber,34664148628
+24,Taller la sierra,Taller mecánico,"C. Soprano Victoria de los Angeles, 14011 Córdoba",674 45 63 11,1.31,024-taller-la-sierra,34674456311
+25,Flamenk's,Tienda de ropa,"C. Consejo de Distrito, 12, Poniente Nte., 14011 Córdoba",635 66 83 01,1.37,025-flamenk-s,34635668301
+26,Restaurante La Caprichosa Córdoba,Parrilla,"Av. del Mediterráneo, 7, 14011 Córdoba",603 56 47 80,1.4,026-restaurante-la-caprichosa-cordoba,34603564780
+27,Óptica Avenida,"Óptica, Optometrista","Jose Maria Martorell s/n, local 26A, 14005 Córdoba",601 15 35 99,1.4,027-optica-avenida,34601153599
+28,Restaurante El Rincón de la Albaida,Restaurante andaluz,"C. San Rafael de la Albaida, 8, Poniente Nte., 14011 Córdoba",605 76 67 99,1.43,028-restaurante-el-rincon-de-la-albaida,34605766799
+29,ESCUELA INFANTIL LOS SOLETES,Guardería,"C. Isla Formentera, 24, Noroeste, 14011 Córdoba",671 94 16 00,1.44,029-escuela-infantil-los-soletes,34671941600
+30,Restaurante El Alma de Antonio,Restaurante,"C. Isla Menorca, 2, Noroeste, 14011 Córdoba",684 48 52 47,1.54,030-restaurante-el-alma-de-antonio,34684485247
+31,Cafetería El Cerezo,"Cafetería, Bar","C. Escritora María Teresa de León, 14004 Córdoba",663 50 00 77,1.57,031-cafeteria-el-cerezo,34663500077
+32,Clínica Dental del Valle,"Dentista, Higienista dental, Periodoncista de implantes dentales, Endodoncista, Ortodoncista, Dentista infantil","Av. Lagartijo, 2, Poniente Sur, 14005 Córdoba",692 16 78 89,1.58,032-clinica-dental-del-valle,34692167889
+33,Estética Mari Mar,Esteticista facial,"Pje. Jose Manuel Rodriguez Lopez, 7, Loc 12, Poniente Sur, 14005 Córdoba",672 17 35 21,1.58,033-estetica-mari-mar,34672173521
+34,Taberna de Poniente,Bar,"C. Rafael Márquez Mazzantini, 7, Poniente Sur, 14005 Córdoba",627 95 79 54,1.59,034-taberna-de-poniente,34627957954
+35,La Despensita,Cafetería,"C. Rafael Márquez Mazzantini, 7, Poniente Sur, 14005 Córdoba",638 84 00 88,1.6,035-la-despensita,34638840088
+36,Victoria Toledano Natural Beauty,"Centro de estética, Centro de depilación láser, Salón de manicura y pedicura","Av. Lagartijo, 4, Loc 22, Poniente Sur, 14005 Córdoba",600 76 22 38,1.63,036-victoria-toledano-natural-beauty,34600762238
+37,Becerra Peluqueros,Peluquería,"Av. Guerrita, 32, Poniente Sur, 14005 Córdoba",680 68 06 73,1.64,037-becerra-peluqueros,34680680673
+38,"De La Fuente, Electricidad del Automóvil",Taller de automóviles,"Av. Lagartijo, 6, Poniente Sur, 14005 Córdoba",678 23 66 56,1.65,038-de-la-fuente-electricidad-del-automovil,34678236656
+39,Fran Gámez Peluquería y bienestar,Peluquería,"Av. Guerrita, 19, Poniente Sur, 14005 Córdoba",681 87 25 36,1.66,039-fran-gamez-peluqueria-y-bienestar,34681872536
+40,Carnicería Juani,Carnicería,"C. Manuel Fuentes ""Bocanegra"", 25, Poniente Sur, 14005 Córdoba",670 69 10 14,1.76,040-carniceria-juani,34670691014
+41,Centro de Belleza Mimate,Peluquería,"C. José Dámaso ""Pepete"", 21, Poniente Sur, 14005 Córdoba",695 17 35 32,1.77,041-centro-de-belleza-mimate,34695173532
+42,Hnos. F.Jordán,Carnicería,"C. José Dámaso ""Pepete"", 21, Poniente Sur, 14004 Córdoba",675 19 82 07,1.77,042-hnos-f-jordan,34675198207
+43,Cañadú Artesanos,Panadería,"Plaza Cardenal Cisneros, s/n, Poniente Sur, 14005 Córdoba",614 28 15 14,1.85,043-canadu-artesanos,34614281514
+44,Talleres Márquez,Taller de reparación de automóviles,"C. José María Pemán, 2, Poniente Sur, 14004 Córdoba",644 46 48 35,1.86,044-talleres-marquez,34644464835
+45,Centro De Educación Infantil Babis,Centro educativo,"Av. Virgen de los Dolores, 1, Poniente Sur, 14004 Córdoba",633 33 09 93,1.87,045-centro-de-educacion-infantil-babis,34633330993
+46,Fermento Casa de Panaderos,Panadería,"C. Escritora Gloria Fuertes, 16, Poniente Sur, 14004 Córdoba",682 58 37 56,1.93,046-fermento-casa-de-panaderos,34682583756
+47,Floristería El Encanto Familiar,Floristería,"Calle Sta. María de Trassierra, 48, Noroeste, 14011 Córdoba",633 46 05 95,1.96,047-floristeria-el-encanto-familiar,34633460595
+48,Centro Veterinario Turruñuelos,Veterinario,"Av. de Turruñuelos, 1, 14012 Córdoba",638 39 53 55,1.97,048-centro-veterinario-turrunuelos,34638395355
+49,Frutería Mi Huerto,Frutería,"C. Infanta Doña María, 68, Poniente Sur, 14004 Córdoba",689 45 27 26,2.05,049-fruteria-mi-huerto,34689452726
+50,Frutería Juan David,Tienda de alimentación,"Poniente Sur, 14004 Córdoba",631 21 24 01,2.08,050-fruteria-juan-david,34631212401
+51,BANANA Coffee,Cafetería,"C. Blvr. Hernán Ruiz, 9, Poniente Sur, 14005 Córdoba",676 82 32 04,2.09,051-banana-coffee,34676823204
+52,Spot Café,Cafetería,"Cam. de los Sastres, 32, Poniente Sur, 14004 Córdoba",691 53 16 64,2.1,052-spot-cafe,34691531664
+53,Figaro Barber House,"Barbería, Peluquería","C. Felipe II, 1, Poniente Sur, 14005 Córdoba",662 49 39 20,2.12,053-figaro-barber-house,34662493920
+54,Frutería Mi Huerto 2,Frutería,"Av. del Aeropuerto, 12, Poniente Sur, 14004 Córdoba",689 45 27 26,2.12,054-fruteria-mi-huerto-2,34689452726
+55,DC BARBER,Barbería,"C. de Damasco, 13, Poniente Sur, 14004 Córdoba",664 55 61 58,2.19,055-dc-barber,34664556158
+56,fruteria La Tropical ciudad jardin,Frutería,"Calle Antonio Maura &, C. Marruecos, 14004 Córdoba",651 47 21 06,2.22,056-fruteria-la-tropical-ciudad-jardin,34651472106
+57,Horno de Leña La Tradición,Panadería,"Pl. de Vista Alegre, 4, Poniente Sur, 14004 Córdoba",644 20 48 73,2.23,057-horno-de-lena-la-tradicion,34644204873
+58,Massamore Pizzería,Pizzería,"C. Marruecos, 15, Poniente Sur, 14004 Córdoba",672 93 21 44,2.26,058-massamore-pizzeria,34672932144
+59,Bar 3T,Bar,"Esq, C. María la Judía, C. Conchita Cintrón, 14011 Córdoba",619 20 12 90,2.27,059-bar-3t,34619201290
+60,Talleres Ponce De Leon,Taller mecánico,"C. Luis Ponce de León, 40, Noroeste, 14006 Córdoba",600 39 12 84,2.5,060-talleres-ponce-de-leon,34600391284
+61,Talleres Cosano Automocion,Taller de automóviles,"C. Beatriz Enríquez, 4, Noroeste, 14006 Córdoba",611 47 86 58,2.8,061-talleres-cosano-automocion,34611478658
+62,MON BOTANIQUE,Floristería,"C. Comandante Velázquez, 8, Nte. Sierra, 14006 Córdoba",697 96 65 54,3.3,062-mon-botanique,34697966554
+63,Floristería La Boutique de las Flores Flores y eventos,"Floristería, Tienda de flores secas, Entrega de flores","Av de los Almogávares, 30, Nte. Sierra, 14006 Córdoba",624 18 44 37,3.63,063-floristeria-la-boutique-de-las-flores-flores-y-e,34624184437
+64,Ferretería Bazar Prieto,Ferretería,"C. Úbeda, 4, Sur, 14013 Córdoba",607 54 02 89,3.65,064-ferreteria-bazar-prieto,34607540289
+65,Mario Barber,Barbería,"Av. Virgen de las Angustias, 23, Nte. Sierra, 14006 Córdoba",623 27 11 44,3.65,065-mario-barber,34623271144
+66,Frutería en Córdoba | Terra Origen,"Frutería, Mayorista de frutas y hortalizas","C. Rda. de la Manca, 12, Levante, 14010 Córdoba",619 15 92 65,4.22,066-fruteria-en-cordoba-terra-origen,34619159265
+67,Rico Pan,Panadería,"C. María la Talegona, 1, Poniente Nte., 14005 Córdoba",957 46 31 51,0.07,067-rico-pan,34957463151
+68,Café-Bar Benavides,Bar restaurante,"C. María la Talegona, 11, Poniente Nte., 14005 Córdoba",957 46 15 27,0.09,068-cafe-bar-benavides,34957461527
+69,La Esquinita & Asador,Bar,"C/ José María Baritono Aguilar blanco N•2, local 19, 14005 Córdoba",957 04 19 78,0.11,069-la-esquinita-asador,34957041978
+70,Isabel,"Tienda de comestibles, periódicos y medicamentos","C. Cantaor Juanito Maravillas, 2, Poniente Nte., 14005 Córdoba",957 46 30 37,0.12,070-isabel,34957463037
+71,Peluquería Ana Atalaya,Peluquería,"C. Cantaor Juanito Maravillas, 2, Loc, Poniente Nte., 14005 Córdoba",957 46 64 72,0.12,071-peluqueria-ana-atalaya,34957466472
+72,Peluquería Ros Celi,"Peluquería, Centro de estética","Plaza de la Albolafia, Poniente Nte., 14005 Córdoba",957 46 30 09,0.17,072-peluqueria-ros-celi,34957463009
+73,María José Fernández García,Peluquería,"C. Barítono José M. Aguilar Blanco, 6, Poniente Nte., 14005 Córdoba",957 46 35 22,0.21,073-maria-jose-fernandez-garcia,34957463522
+74,Cafetería Úlia,Cafetería,"Centro Comercial Miralbaida, s/n, Córdoba",957 46 01 81,0.42,074-cafeteria-ulia,34957460181
+75,Farmacia Azahara,Farmacia,"Av. de la Paz, Poniente Nte., 14005 Córdoba",957 46 32 13,0.54,075-farmacia-azahara,34957463213
+76,María Isabel Santos Expósito,Farmacia,"Av. de la Paz, S/N, Poniente Nte., 14005 Córdoba",957 46 32 13,0.55,076-maria-isabel-santos-exposito,34957463213
+77,Alsara Benavente,Tienda de alimentación,"Av. de la Paz, Poniente Nte., 14005 Córdoba",857 80 63 85,0.59,077-alsara-benavente,34857806385
+78,Centro Privado De Educación Infantil Los Compis,Centro de educación preescolar,"C. del Campo, 0, Poniente Nte., 14001 Córdoba",957 46 66 56,0.61,078-centro-privado-de-educacion-infantil-los-compis,34957466656
+79,Restaurante La Central,Restaurante de cocina española,"Av. Isla Fuerteventura, 55, Noroeste, 14011 Córdoba",957 81 64 53,0.68,079-restaurante-la-central,34957816453
+80,Otro Rollo,Bar,"Av. Isla Fuerteventura, 58, Noroeste, 14011 Córdoba",857 83 34 17,0.81,080-otro-rollo,34857833417
+81,Gastrobar El rincón de noa,Restaurante andaluz,"Av. Isla Fuerteventura, Noroeste, 14011 Córdoba",957 39 23 50,0.83,081-gastrobar-el-rincon-de-noa,34957392350
+82,Artizza,Pizzería,"C. Isla Alegranza, 11, Noroeste, 14011 Córdoba",957 13 50 65,0.88,082-artizza,34957135065
+83,Pizzeria Carlos Cordoba,Pizzería,"Av. Isla Fuerteventura, 52, Noroeste, 14011 Córdoba",857 81 81 81,0.98,083-pizzeria-carlos-cordoba,34857818181
+84,Ferretería Modesta,Ferretería,"Felipe Mellizo Cuadrado, 1, Noroeste, 14011 Córdoba",957 46 69 79,1.06,084-ferreteria-modesta,34957466979
+85,Urgencias Veterinarias Córdoba Figueroa,Veterinario,"Pje. Marino Oquendo, 12, Noroeste, 14011 Córdoba",957 46 46 22,1.17,085-urgencias-veterinarias-cordoba-figueroa,34957464622
+86,MAR,Peluquería,"C. de la Isla de Lanzarote, 3c, Noroeste, 14011 Córdoba",957 72 72 75,1.23,086-mar,34957727275
+87,Cafetería bar Los Olivos Casa Felipe,"Bar restaurante, Cafetería","Escriba Lubna, 27, Poniente Sur, 14005 Córdoba",957 45 45 34,1.34,087-cafeteria-bar-los-olivos-casa-felipe,34957454534
+88,Automecánica Valentín,Taller de reparación de automóviles,"C. José Alcaide Irlan, 1, Loc 6-7, Poniente Sur, 14005 Córdoba",957 08 37 13,1.37,088-automecanica-valentin,34957083713
+89,Centro Rápido Cabañas,"Taller de reparación de automóviles, Taller de automóviles, Servicio de cambio de aceite","C. San Adolfo, 2, Poniente Sur, 14005 Córdoba",957 23 29 30,1.39,089-centro-rapido-cabanas,34957232930
+90,Doyslan Hair Salon,Peluquería,"Calle Bailarina Anna Pavlova, Carret. de Trassierra, s/n, local 14, entrada por, 14011 Córdoba",957 47 21 05,1.39,090-doyslan-hair-salon,34957472105
+91,Olga Requena,"Tienda de ropa de mujer, Tienda de ropa","Calle José María Martorell s/n C.C. Zoco. Planta Alta, 14005",957 45 63 11,1.39,091-olga-requena,34957456311
+92,Farmacia Federico Die Martínez,Farmacia,"Jose Maria Martorell, 4, Poniente Sur, 14005 Córdoba",957 45 00 74,1.43,092-farmacia-federico-die-martinez,34957450074
+93,Moda Tocha,Tienda de ropa de mujer,"Jose Maria Martorell, s/n, Poniente Sur, 14005 Córdoba",957 41 22 16,1.44,093-moda-tocha,34957412216
+94,"Panadería La Catalana, 1890",Panadería,"C. Atlántico, 11, Noroeste, 14011 Córdoba",957 02 33 45,1.45,094-panaderia-la-catalana-1890,34957023345
+95,Carnicería Charcutería Marilo,Carnicería,"C. Atlántico, 19, Noroeste, 14011 Córdoba",957 46 49 04,1.47,095-carniceria-charcuteria-marilo,34957464904
+96,Ferretería Cerezo,Ferretería,"C. Isla Formentera, s/n, Noroeste, 14011 Córdoba",957 46 24 37,1.47,096-ferreteria-cerezo,34957462437
+97,Frutas VALVERDE Noreña,"Frutería, Tienda de cestas de regalo, Tienda de frutos secos","C. Atlántico, 19, 3, Noroeste, 14011 Córdoba",957 08 00 00,1.47,097-frutas-valverde-norena,34957080000
+98,Gestiones Inmobiliarias Arroyo del Moro,Agencia inmobiliaria,"C. Atlántico, 19, Noroeste, 14011 Córdoba",957 08 30 29,1.47,098-gestiones-inmobiliarias-arroyo-del-moro,34957083029
+99,Taberna Moriles 1970 Poniente,"Restaurante, Taberna","C. Escritor Conde de Zamora, 10, Loc 1, 14005 Córdoba",957 89 23 33,1.47,099-taberna-moriles-1970-poniente,34957892333
+100,Rafa Raso Peluquero,Peluquería,"Jose Maria Martorell, 8, Poniente Sur, 14005 Córdoba",957 45 63 52,1.48,100-rafa-raso-peluquero,34957456352
+101,Taberna Moriles 1970 Zoco,Bar restaurante,"Jose Maria Martorell, 14, Poniente Sur, 14005 Córdoba",957 23 42 63,1.54,101-taberna-moriles-1970-zoco,34957234263
+102,"Peluqueria, La Peluqueria","Peluquería, Barbería, Estilista","Av. Lagartijo, frente nº 2, Poniente Sur, 14005 Córdoba",957 23 75 90,1.59,102-peluqueria-la-peluqueria,34957237590
+103,Salón De Belleza Isaro - Córdoba,"Peluquería, Esteticista, Salón de manicura y pedicura","Av. de Manolete, 14, Poniente Sur, 14005 Córdoba",957 46 82 04,1.59,103-salon-de-belleza-isaro-cordoba,34957468204
+104,Clínica Dental Zoco Córdoba,"Clínica dental, Cirujano maxilofacial","Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba",957 23 27 48,1.6,104-clinica-dental-zoco-cordoba,34957232748
+105,MI TIENDA,"Tienda de ropa, Tienda de ropa infantil, Tienda de ropa de hombre, Tienda de ropa de mujer","Av. de Manolete, 12, Poniente Sur, 14005 Córdoba",957 45 35 12,1.61,105-mi-tienda,34957453512
+106,Cafetería La Manoletina,Cafetería,"Av. Guerrita, 21, Poniente Sur, 14005 Córdoba",957 45 40 23,1.65,106-cafeteria-la-manoletina,34957454023
+107,Tres Hileras,"Panadería, Cafetería, Pastelería","C. Manuel Cano ""El Pireo"", 1, Poniente Sur, 14005 Córdoba",957 91 47 89,1.67,107-tres-hileras,34957914789
+108,Unicos estilistas,Peluquería,"Av. Guerrita, 17, Poniente Sur, 14005 Córdoba",957 45 38 38,1.67,108-unicos-estilistas,34957453838
+109,Floristería Jardín,Floristería,"Av. Guerrita, 22, Poniente Sur, 14005 Córdoba",957 23 68 61,1.73,109-floristeria-jardin,34957236861
+110,Frutería Hermanos R Checa,Frutería,"C. Julio Pellicer, 4, Poniente Sur, 14005 Córdoba",957 45 31 89,1.74,110-fruteria-hermanos-r-checa,34957453189
+111,Café Javyra,Cafetería,"C. José Dámaso ""Pepete"", 21, Poniente Sur, 14005 Córdoba",957 08 07 32,1.77,111-cafe-javyra,34957080732
+112,Clínica Veterinaria la Paz,Veterinario,"C. Pedro Nolasco Meléndez, 36, Noroeste, 14011 Córdoba",957 46 56 56,1.78,112-clinica-veterinaria-la-paz,34957465656
+113,Pizzeria Il Piccantino,"Pizzería, Cervecería, Restaurante especializado en döner kebab, Restaurante de comida rápida, Hamburguesería","Urb. Parque de las Avenidas, 2, Poniente Sur, 14004 Córdoba",957 04 22 08,1.78,113-pizzeria-il-piccantino,34957042208
+114,Carnicería Manolín Sierra,Carnicería,"Av. Guerrita, 20, Poniente Sur, 14005 Córdoba",957 45 22 03,1.79,114-carniceria-manolin-sierra,34957452203
+115,Carnicería Toñi,Carnicería,"local 4, Poniente Sur, 14004 Córdoba",957 41 34 31,1.79,115-carniceria-toni,34957413431
+116,Casa Fran Cervecería,"Bar restaurante, Restaurante de cocina española","C. Manuel Fuentes ""Bocanegra"", 31, Poniente Sur, 14005 Córdoba",957 41 15 11,1.8,116-casa-fran-cerveceria,34957411511
+117,Ferretería Sufega S L,Ferretería,"Av. Guerrita, 9, Poniente Sur, 14005 Córdoba",957 48 18 07,1.8,117-ferreteria-sufega-s-l,34957481807
+118,Clínica Dental - Dra. Mercedes Velasco Martínez,Dentista,"EDIFICIO PARQUE, Av. Gran Vía Parque, 27, Poniente Sur, 14005 Córdoba",957 45 47 37,1.82,118-clinica-dental-dra-mercedes-velasco-martinez,34957454737
+119,Clínica Dental Francisco Córdoba Benítez,Clínica dental,"Av. Guerrita, 10, Poniente Sur, 14005 Córdoba",957 41 32 22,1.82,119-clinica-dental-francisco-cordoba-benitez,34957413222
+120,Carnicerías Pepe,Carnicería,"Gta. de Cisneros, Poniente Sur, 14005 Córdoba",957 23 34 62,1.83,120-carnicerias-pepe,34957233462
+121,Ana_a Centro de Estética y Bienestar,"Centro de estética, Servicio de aromaterapia, Esteticista, Esteticista facial, Masajista, Salón de manicura y pedicura, Clínica especializada, Centro de bronceado, Centro de salud y bienestar","Av. del Aeropuerto, 48, 14004 Córdoba",744 65 94 68,1.84,121-ana-a-centro-de-estetica-y-bienestar,34744659468
+122,Escuela de Educación Infantil Tréboles,Centro de educación preescolar,"C. Sagrada Familia, 0, Noroeste, 14011 Córdoba",957 40 64 44,1.84,122-escuela-de-educacion-infantil-treboles,34957406444
+123,Servandalus S L,Taller de automóviles,"C. Alcalde Fernández Mesa Porras, 4, Poniente Sur, 14005 Córdoba",957 23 55 10,1.86,123-servandalus-s-l,34957235510
+124,Carnicería Mendoza,Carnicería,"C/ Teresa de Calcuta, 10, Noroeste, 14011 Córdoba",957 40 13 98,1.87,124-carniceria-mendoza,34957401398
+125,Sermacar,Taller de reparación de automóviles,"C/ Teresa de Calcuta, Noroeste, 14011 Córdoba",957 84 55 29,1.88,125-sermacar,34957845529
+126,Ana Lorente Estilista,"Peluquería, Servicio de tratamiento del cabello, Tienda de belleza y salud","C/ María Montessori, s/n, Noroeste, Noroeste, 14011 Córdoba",957 34 01 86,1.9,126-ana-lorente-estilista,34957340186
+127,Krem,"Cafetería, Restaurante de desayunos, Heladería, Pastelería","Av. de Turruñuelos, 1, 14012 Córdoba",957 22 83 27,1.94,127-krem,34957228327
+128,Farmacia Arenas Colomer 13 horas De Lunes A Sábado,Farmacia,"Av. de Medina Azahara, 29, BAJO, Poniente Sur, 14005 Córdoba",957 23 27 46,1.99,128-farmacia-arenas-colomer-13-horas-de-lunes-a-saba,34957232746
+129,"Poniente Administraciones y Servicios,SC",Administrador de la propiedad,"C. Rodolfo Gil, 7, Poniente Sur, 14005 Córdoba",957 41 30 36,1.99,129-poniente-administraciones-y-servicios-sc,34957413036
+130,Frutas Zafra,Frutería,"Av. Virgen de los Dolores, 12, Poniente Sur, 14004 Córdoba",957 41 25 58,2.0,130-frutas-zafra,34957412558
+131,Farmacia 365 DIAS Miguel Lozano,Farmacia,"Calle Sta. María de Trassierra, 38, Noroeste, 14011 Córdoba",957 27 34 91,2.03,131-farmacia-365-dias-miguel-lozano,34957273491
+132,Ferretería Hermanos Calzada,"Ferretería, Tienda de bricolaje, Tienda de pinturas","Av. de Medina Azahara, 19, Poniente Sur, 14005 Córdoba",957 23 62 02,2.05,132-ferreteria-hermanos-calzada,34957236202
+133,Café Niza,"Cafetería, Restaurante de desayunos","C. Antonio Maura, 43, Local 2, Poniente Sur, 14004 Córdoba",957 46 81 77,2.09,133-cafe-niza,34957468177
+134,Centro Veterinario Parque Sierra,Veterinario,"C. Felipe II, 5, Poniente Sur, 14005 Córdoba",957 46 46 16,2.1,134-centro-veterinario-parque-sierra,34957464616
+135,Pastelería Savoy,"Pastelería, Panadería, Cafetería","C. Maestro Priego López, 15, Poniente Sur, 14004 Córdoba",957 23 59 97,2.14,135-pasteleria-savoy,34957235997
+136,Victoriano Perez Embutidos Artesanos,Carnicería,"C. Antonio Maura, 29, Poniente Sur, 14004 Córdoba",957 89 44 59,2.18,136-victoriano-perez-embutidos-artesanos,34957894459
+137,Talleres Fergón,Taller de automóviles,"C/. Pol. Ind. Ctra. Palma del Río Manzana San Eloy, naves d9-d10 Junto a, 14005 Córdoba",957 23 20 92,2.26,137-talleres-fergon,34957232092
+138,Floristería y Decoración Aurora,Floristería,"Calle Dr. Gregorio Marañón, 3, Centro, 14004 Córdoba",957 20 33 41,2.77,138-floristeria-y-decoracion-aurora,34957203341
+139,Ana Sierra Herrera,Farmacia,"Av. de la Arruzafa, 5, Nte. Sierra, 14012 Córdoba",957 27 26 98,2.88,139-ana-sierra-herrera,34957272698
+140,Ferretería Industrial Cordobesa Sl,Ferretería,"C. la Palmera, 18, Nte. Sierra, 14006 Córdoba",957 27 75 75,3.16,140-ferreteria-industrial-cordobesa-sl,34957277575
+141,TALLERES ANTONIO CORPAS OGABAN S.L,Taller de reparación de automóviles,"Av. Virgen de las Angustias, 30, Nte. Sierra, 14006 Córdoba",957 28 12 03,3.35,141-talleres-antonio-corpas-ogaban-s-l,34957281203
+142,Ferretería Antevi,Ferretería,"C. Sta. Rosa, 20, Nte. Sierra, 14006 Córdoba",957 27 06 88,3.39,142-ferreteria-antevi,34957270688
+143,SINGULAR - Brunch y café,"Cafetería, Restaurante de brunch","Rda. de Isasa, 4, Loc 3, Centro, 14003 Córdoba",957 91 51 00,3.39,143-singular-brunch-y-cafe,34957915100
+144,Escuela Infantil Chocolate,Guardería,"C. López Amo, 4, Nte. Sierra, 14006 Córdoba",957 08 12 89,3.46,144-escuela-infantil-chocolate,34957081289
+145,Manuel Salinas Díaz,Frutería,"Pl. de Andalucía, 6, Sur, 14009 Córdoba",957 10 69 86,3.55,145-manuel-salinas-diaz,34957106986
+146,CARNES GONZALEZ ENRÍQUEZ,Carnicería,"C. Obispo López Criado, 5, Centro, 14001 Córdoba",957 48 00 59,3.75,146-carnes-gonzalez-enriquez,34957480059
+147,Frutería Medrán,"Frutería, Mayorista de frutas y hortalizas","C. Abén Mazarra, 18, Nte. Sierra, 14006 Córdoba",957 27 31 58,3.8,147-fruteria-medran,34957273158
+148,Floristería Granada,Floristería,"Av. Granada, 18, Sur, 14009 Córdoba",957 29 33 05,3.89,148-floristeria-granada,34957293305
+149,Enrique V el rey de la fruta,Frutería,"Av. de Ntra. Sra. de la Fuensanta, 2, Sureste, 14010 Córdoba",957 07 04 09,4.33,149-enrique-v-el-rey-de-la-fruta,34957070409
+150,Floristería Encarnita,Floristería,"Av. de Libia, Levante, 14010 Córdoba",957 25 22 52,4.44,150-floristeria-encarnita,34957252252

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Peluqueria, La Peluqueria en Av. Lagartijo, frente nº 2, Poniente Sur, 14005 Córdoba. Imagen y cuidado personal en Poniente Sur, Córdoba. Teléfono 957 23 75 90.">
+<meta name="theme-color" content="#fbf6f4">
+<title>Peluqueria, La Peluqueria | Imagen y cuidado personal en Córdoba</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  :root{--accent:#d8a7a0;--accent-2:#f2dfdb;--wash:#fbf6f4;--accent-deep:#3d2e2c;}
+  .eyebrow,.hero-note span,.point-mark,.service-num{color:var(--accent-deep)}
+  .hero-note span{background:var(--accent)}
+</style>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+</head>
+<body>
+<div class="progress" id="progressBar" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="nav container">
+    <a class="brand" href="#inicio"><img class="brand-logo" src="logo.svg" alt="Logo de Peluqueria, La Peluqueria"></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre">El local</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-phone" href="tel:+34957237590">Llamar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Poniente Sur · Córdoba</p>
+        <h1>Tu estilo, <em>siempre a punto</em>.</h1>
+        <p class="hero-lead">Un espacio pensado para sentirte bien desde que entras: atención cercana, buen gusto y un resultado impecable en cada visita.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/34957237590" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+34957237590">Llamar al 957 23 75 90</a>
+        </div>
+        <p class="hero-note"><span></span>Cita previa · Atención cercana</p>
+      </div>
+
+      <aside class="hero-card reveal d2">
+        <div class="hero-card-top">
+          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
+          <div class="badge">Imagen y cuidado personal</div>
+        </div>
+        <ul class="info-list">
+          <li><span class="ico">📍</span><div><strong>Dirección</strong>Av. Lagartijo, frente nº 2, Poniente Sur, 14005 Córdoba</div></li>
+          <li><span class="ico">📞</span><div><strong>Teléfono</strong><a href="tel:+34957237590">957 23 75 90</a></div></li>
+          <li><span class="ico">🕒</span><div><strong>Horario</strong>Llámanos o escríbenos y te confirmamos el horario.</div></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="local-strip">
+    <div class="container">
+      <p>En el barrio, cerca de ti, con trato directo.</p>
+      <div class="chips">
+        <span class="chip">Poniente Sur</span>
+        <span class="chip">Peluquería</span>
+        <span class="chip">Atención cercana</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Lo que hacemos</p>
+        <h2>Servicios para el <em>día a día</em></h2>
+        <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service reveal d1">
+          <div class="service-num">01</div>
+          <h3>Corte y peinado a medida</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+        <article class="service reveal d2">
+          <div class="service-num">02</div>
+          <h3>Color y tratamientos</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+        <article class="service reveal d3">
+          <div class="service-num">03</div>
+          <h3>Arreglo de barba y acabados</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+        <article class="service reveal d4">
+          <div class="service-num">04</div>
+          <h3>Cuidado facial y estética</h3>
+          <p>Un servicio cercano, con atención tranquila y el cuidado que se nota en los detalles.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="sobre">
+    <div class="container about-wrap">
+      <div class="about-panel reveal">
+        <p class="eyebrow">Cerca de ti</p>
+        <h2>Un sitio de barrio, <em>de confianza</em></h2>
+        <p>Estamos en Poniente Sur, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
+        <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
+      </div>
+      <div class="about-points">
+          <div class="point reveal d1">
+            <div class="point-mark">1</div>
+            <div>
+              <h3>Elige tu momento</h3>
+              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+            </div>
+          </div>
+          <div class="point reveal d2">
+            <div class="point-mark">2</div>
+            <div>
+              <h3>Te asesoramos sin prisa</h3>
+              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+            </div>
+          </div>
+          <div class="point reveal d3">
+            <div class="point-mark">3</div>
+            <div>
+              <h3>Sal con tu mejor versión</h3>
+              <p>Te atendemos con claridad y sin prisas, para que sepas en todo momento qué esperar.</p>
+            </div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contacto">
+    <div class="container contact-wrap">
+      <div class="contact-card reveal">
+        <p class="eyebrow">Contacto</p>
+        <h2>Estamos <em>a un mensaje</em></h2>
+        <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="https://wa.me/34957237590" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-outline" href="tel:+34957237590">Llamar</a>
+        </div>
+        <ul class="contact-details">
+          <li><b>Dirección</b>Av. Lagartijo, frente nº 2, Poniente Sur, 14005 Córdoba</li>
+          <li><b>Teléfono</b><a href="tel:+34957237590">957 23 75 90</a></li>
+          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&query=Peluqueria%2C%20La%20Peluqueria%2C%20Av.%20Lagartijo%2C%20frente%20n%C2%BA%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Abrir en Google Maps</a></li>
+        </ul>
+      </div>
+
+      <div class="map-card reveal d2">
+        <div>
+          <p class="eyebrow">Dónde estamos</p>
+          <p class="big">Te esperamos en Poniente Sur</p>
+          <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
+        </div>
+        <div class="map-placeholder" aria-label="Ubicación aproximada">
+          <div class="pin"><strong>Peluqueria, La Peluqueria</strong>Av. Lagartijo, frente nº 2, Poniente Sur, 14005 Córdoba</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <p>© Peluqueria, La Peluqueria · Av. Lagartijo, frente nº 2, Poniente Sur, 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.</span></p>
+    <div class="footer-links">
+      <a href="tel:+34957237590">Llamar</a>
+      <a href="https://wa.me/34957237590" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Peluqueria%2C%20La%20Peluqueria%2C%20Av.%20Lagartijo%2C%20frente%20n%C2%BA%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a>
+    </div>
+  </div>
+</footer>
+
+<a class="mobile-cta" href="https://wa.me/34957237590" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<script src="script.js"></script>
+</body>
+</html>

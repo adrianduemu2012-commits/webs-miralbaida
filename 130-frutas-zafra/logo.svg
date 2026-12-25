@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Frutas Zafra">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #33382b; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #33382b; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#eef3e5" stroke="#b9c99a" stroke-width="1.5"/>
+  <path d="M12 5c-3 0-6 2-6 6s3 7 6 8c3-1 6-4 6-8s-3-6-6-6zm0-2v2m-3 1l2 2" fill="none" stroke="#33382b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="44">Frutas Zafra</text>
+  
+  <text class="s" x="86" y="66">FRUTERÍA</text>
+</svg>

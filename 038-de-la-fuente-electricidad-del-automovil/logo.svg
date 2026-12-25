@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="De La Fuente, Electricidad del Automóvil">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #28343a; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #28343a; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#e3eef3" stroke="#93b7c8" stroke-width="1.5"/>
+  <path d="M14 7l3 3-7 7H7v-3l7-7zm-2 2l2 2" fill="none" stroke="#28343a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="38">De La Fuente,</text>
+  <text class="n" x="86" y="62">Electricidad del …</text>
+  <text class="s" x="86" y="80">TALLER DE AUTOMÓVILES</text>
+</svg>

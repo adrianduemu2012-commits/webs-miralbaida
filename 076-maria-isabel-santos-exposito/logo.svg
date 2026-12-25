@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="María Isabel Santos Expósito">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2a3837; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #2a3837; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#e5f1f0" stroke="#9bc5c0" stroke-width="1.5"/>
+  <path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5z" fill="none" stroke="#2a3837" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="38">María Isabel</text>
+  <text class="n" x="86" y="62">Santos Expósito</text>
+  <text class="s" x="86" y="80">FARMACIA</text>
+</svg>

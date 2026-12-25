@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Pizzeria Il Piccantino">
+  <defs>
+    <style>
+      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #3b2f27; }
+      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #3b2f27; letter-spacing: 2px; opacity:.72; }
+    </style>
+  </defs>
+  <rect x="2" y="10" width="70" height="70" rx="20" fill="#f6eadf" stroke="#d9a87a" stroke-width="1.5"/>
+  <path d="M6 3v7a2 2 0 004 0V3M8 10v11M16 3v6a2 2 0 004 0V3v18" fill="none" stroke="#3b2f27" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
+  <text class="n" x="86" y="38">Pizzeria</text>
+  <text class="n" x="86" y="62">Il Piccantino</text>
+  <text class="s" x="86" y="80">PIZZERÍA</text>
+</svg>
