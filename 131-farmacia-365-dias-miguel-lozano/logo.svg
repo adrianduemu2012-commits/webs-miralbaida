@@ -1,13 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Farmacia 365 DIAS Miguel Lozano">
-  <defs>
-    <style>
-      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2a3837; }
-      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #2a3837; letter-spacing: 2px; opacity:.72; }
-    </style>
-  </defs>
+  <defs><style>
+    .n { font: 700 21px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2a3837; }
+    .s { font: 600 9px 'Source Sans 3', Arial, sans-serif; fill: #2a3837; letter-spacing: 2.2px; opacity:.68; }
+  </style></defs>
   <rect x="2" y="10" width="70" height="70" rx="20" fill="#e5f1f0" stroke="#9bc5c0" stroke-width="1.5"/>
-  <path d="M9 4h6v5h5v6h-5v5H9v-5H4V9h5z" fill="none" stroke="#2a3837" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
-  <text class="n" x="86" y="38">Farmacia 365</text>
-  <text class="n" x="86" y="62">DIAS Miguel Lozano</text>
-  <text class="s" x="86" y="80">FARMACIA</text>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2a3837" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 5v14M5 12h14"/><rect x="5" y="5" width="14" height="14" rx="4"/></g></g>
+  <text class="n" x="86" y="38">Farmacia 365</text><text class="n" x="86" y="60">DIAS Miguel Lozano</text>
+  <text class="s" x="86" y="78">FARMACIA Y SALUD</text>
 </svg>

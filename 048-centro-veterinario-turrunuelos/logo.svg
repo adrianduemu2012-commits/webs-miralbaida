@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Centro Veterinario Turruñuelos">
-  <defs>
-    <style>
-      .n { font: 700 22px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2d3a2f; }
-      .s { font: 600 10px 'Source Sans 3', Arial, sans-serif; fill: #2d3a2f; letter-spacing: 2px; opacity:.72; }
-    </style>
-  </defs>
+  <defs><style>
+    .n { font: 700 21px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2d3a2f; }
+    .s { font: 600 9px 'Source Sans 3', Arial, sans-serif; fill: #2d3a2f; letter-spacing: 2.2px; opacity:.68; }
+  </style></defs>
   <rect x="2" y="10" width="70" height="70" rx="20" fill="#e7f1e8" stroke="#9fc2a3" stroke-width="1.5"/>
-  <path d="M12 8a2 2 0 114 0 2 2 0 01-4 0zm-4 0a2 2 0 114 0 2 2 0 01-4 0zm2 5c0-2 1-3 2-3s2 1 2 3c0 3-1 5-2 5s-2-2-2-5z" fill="none" stroke="#2d3a2f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(17,25) scale(1.65)"/>
-  <text class="n" x="86" y="38">Centro</text>
-  <text class="n" x="86" y="62">Veterinario Turru…</text>
-  <text class="s" x="86" y="80">VETERINARIO</text>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2d3a2f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <ellipse cx="12" cy="13.5" rx="5" ry="4.5"/>
+        <circle cx="7.5" cy="7.5" r="1.8"/><circle cx="12" cy="6.5" r="1.8"/><circle cx="16.5" cy="7.5" r="1.8"/>
+        <circle cx="12" cy="14.5" r="1.2" fill="#2d3a2f" stroke="none"/></g></g>
+  <text class="n" x="86" y="38">Centro Veterinario</text><text class="n" x="86" y="60">Turruñuelos</text>
+  <text class="s" x="86" y="78">CUIDADO ANIMAL</text>
 </svg>
