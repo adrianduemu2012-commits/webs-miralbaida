@@ -1,11 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Clínica Dental Francisco Córdoba Benítez">
   <defs><style>
-    .n { font: 700 21px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2a3837; }
-    .s { font: 600 9px 'Source Sans 3', Arial, sans-serif; fill: #2a3837; letter-spacing: 2.2px; opacity:.68; }
+    .n { font: 700 20px Georgia, 'Times New Roman', Times, serif; fill: #2a3837; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2a3837; letter-spacing: 2.2px; }
   </style></defs>
   <rect x="2" y="10" width="70" height="70" rx="20" fill="#e5f1f0" stroke="#9bc5c0" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2a3837" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 5v14M5 12h14"/><rect x="5" y="5" width="14" height="14" rx="4"/></g></g>
-  <text class="n" x="86" y="38">Clínica Dental Francis</text><text class="n" x="86" y="60">Córdoba Benítez</text>
-  <text class="s" x="86" y="78">SALUD Y CLÍNICA</text>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2a3837" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5c-2 0-3.5 1.8-3.5 4.2 0 3 1.6 4.3 2.2 7.3.4 2.4 1 4 2.2 4s1.6-2 2.6-4.5c.4-1 .8-1.5 1.5-1.5s1.1.5 1.5 1.5c1 2.5 1.4 4.5 2.6 4.5s1.8-1.6 2.2-4c.6-3 2.2-4.3 2.2-7.3 0-2.4-1.5-4.2-3.5-4.2-2 0-3 1.2-5 1.2s-3-1.2-5-1.2Z"/></g></g>
+  <text class="n" x="86" y="38">Clínica Dental Francisco</text><text class="n" x="86" y="60">Córdoba Benítez</text>
+  <text class="s" x="86" y="78">CLÍNICA DENTAL</text>
 </svg>

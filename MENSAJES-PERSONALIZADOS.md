@@ -1,4 +1,4 @@
-# Mensajes personalizados (NO ENVIAR hasta decir OKEY)
+# Mensajes personalizados (1–11 ya enviados; 12–50 pendientes de reconexión de WhatsApp)
 
 ## 1. Autoservicio Lola — 645 48 98 87
 Carpeta: `001-autoservicio-lola`
@@ -6,11 +6,17 @@ Carpeta: `001-autoservicio-lola`
 ```text
 Hola, Autoservicio Lola:
 
-He visto vuestro negocio en Google (tienda de alimentación), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de alimentación), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/001-autoservicio-lola/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -22,11 +28,17 @@ Carpeta: `002-frutas-y-verduras-rafa`
 ```text
 Hola, Frutas Y Verduras Rafa:
 
-He visto vuestro negocio en Google (frutería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/002-frutas-y-verduras-rafa/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -38,11 +50,17 @@ Carpeta: `003-peluqueria-canina-mis-consentidos`
 ```text
 Hola, Peluquería Canina Mis Consentidos:
 
-He visto vuestro negocio en Google (peluquero de mascotas), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquero de mascotas), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/003-peluqueria-canina-mis-consentidos/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -54,11 +72,17 @@ Carpeta: `004-the-barber-studio`
 ```text
 Hola, The Barber Studio:
 
-He visto vuestro negocio en Google (barbería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (barbería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/004-the-barber-studio/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -70,11 +94,17 @@ Carpeta: `005-taberna-casa-diego`
 ```text
 Hola, Taberna Casa Diego:
 
-He visto vuestro negocio en Google (restaurante), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (restaurante), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/005-taberna-casa-diego/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -86,11 +116,17 @@ Carpeta: `006-peluqueria-de-caballeros-yague`
 ```text
 Hola, Peluquería de Caballeros Yagüe:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/006-peluqueria-de-caballeros-yague/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -102,11 +138,17 @@ Carpeta: `007-overland-cordoba`
 ```text
 Hola, Overland Córdoba:
 
-He visto vuestro negocio en Google (carpintería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carpintería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/007-overland-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -118,11 +160,17 @@ Carpeta: `008-j-l-peluquero-barbershop`
 ```text
 Hola, J. L. Peluquero Barbershop:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/008-j-l-peluquero-barbershop/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -134,11 +182,17 @@ Carpeta: `009-cayetano-herman-carmona`
 ```text
 Hola, Cayetano Hermán Carmona:
 
-He visto vuestro negocio en Google (servicio de transporte de mercancías), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (servicio de transporte de mercancías), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/009-cayetano-herman-carmona/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -150,11 +204,17 @@ Carpeta: `010-electrodomesticos-cordoba`
 ```text
 Hola, Electrodomésticos Córdoba:
 
-He visto vuestro negocio en Google (tienda de artículos para el hogar), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de artículos para el hogar), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/010-electrodomesticos-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -166,11 +226,17 @@ Carpeta: `011-lacolada-miralbaida`
 ```text
 Hola, LaColada Miralbaida:
 
-He visto vuestro negocio en Google (lavandería de autoservicio), en Miralbaida, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (lavandería de autoservicio), en Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/011-lacolada-miralbaida/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -182,11 +248,17 @@ Carpeta: `012-pizzeria-la-buena`
 ```text
 Hola, Pizzeria La Buena:
 
-He visto vuestro negocio en Google (pizzería), en Miralbaida, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pizzería), en Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/012-pizzeria-la-buena/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -198,11 +270,17 @@ Carpeta: `013-importaciones-y-exportaciones-roumak-espana-s-l`
 ```text
 Hola, Importaciones Y Exportaciones Roumak España S.L.:
 
-He visto vuestro negocio en Google (empresa de importación y exportación), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (empresa de importación y exportación), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/013-importaciones-y-exportaciones-roumak-espana-s-l/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -214,11 +292,17 @@ Carpeta: `014-panaderia-naty`
 ```text
 Hola, Panadería Naty:
 
-He visto vuestro negocio en Google (panadería), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/014-panaderia-naty/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -230,11 +314,17 @@ Carpeta: `015-peluqueria-manu-lopez`
 ```text
 Hola, Peluqueria Manu Lopez:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/015-peluqueria-manu-lopez/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -246,11 +336,17 @@ Carpeta: `016-los-curritos-bar`
 ```text
 Hola, Los Curritos Bar:
 
-He visto vuestro negocio en Google (bar restaurante), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar restaurante), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/016-los-curritos-bar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -262,11 +358,17 @@ Carpeta: `017-pau-estilistas`
 ```text
 Hola, Pau Estilistas:
 
-He visto vuestro negocio en Google (peluquería), en Noroeste, a unos 0,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Noroeste, a unos 0,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/017-pau-estilistas/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -278,11 +380,17 @@ Carpeta: `018-nuwa-cafe-cordoba`
 ```text
 Hola, Nüwa Café Córdoba:
 
-He visto vuestro negocio en Google (bar), en Poniente Norte, a unos 0,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar), en Poniente Norte, a unos 0,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/018-nuwa-cafe-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -294,11 +402,17 @@ Carpeta: `019-on-training-club-centro-de-entrenamiento`
 ```text
 Hola, ON Training CLUB - Centro de entrenamiento:
 
-He visto vuestro negocio en Google (gimnasio), en Poniente Norte, a unos 0,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (gimnasio), en Poniente Norte, a unos 0,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/019-on-training-club-centro-de-entrenamiento/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -310,11 +424,17 @@ Carpeta: `020-talleres-servan`
 ```text
 Hola, Talleres Serván:
 
-He visto vuestro negocio en Google (taller mecánico), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller mecánico), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/020-talleres-servan/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -326,11 +446,17 @@ Carpeta: `021-civet`
 ```text
 Hola, Civet:
 
-He visto vuestro negocio en Google (veterinario), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (veterinario), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/021-civet/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -342,11 +468,17 @@ Carpeta: `022-calum-cordoba`
 ```text
 Hola, Calum Córdoba:
 
-He visto vuestro negocio en Google (entrenador personal), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (entrenador personal), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/022-calum-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -358,11 +490,17 @@ Carpeta: `023-alex-s-barber`
 ```text
 Hola, Alex's Barber:
 
-He visto vuestro negocio en Google (barbería), en Noroeste, a unos 1,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (barbería), en Noroeste, a unos 1,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/023-alex-s-barber/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -374,11 +512,17 @@ Carpeta: `024-taller-la-sierra`
 ```text
 Hola, Taller la sierra:
 
-He visto vuestro negocio en Google (taller mecánico), en Poniente Norte, a unos 1,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller mecánico), en Poniente Norte, a unos 1,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/024-taller-la-sierra/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -390,11 +534,17 @@ Carpeta: `025-flamenk-s`
 ```text
 Hola, Flamenk's:
 
-He visto vuestro negocio en Google (tienda de ropa), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de ropa), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/025-flamenk-s/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -406,11 +556,17 @@ Carpeta: `026-restaurante-la-caprichosa-cordoba`
 ```text
 Hola, Restaurante La Caprichosa Córdoba:
 
-He visto vuestro negocio en Google (parrilla), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (parrilla), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/026-restaurante-la-caprichosa-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -422,11 +578,17 @@ Carpeta: `027-optica-avenida`
 ```text
 Hola, Óptica Avenida:
 
-He visto vuestro negocio en Google (óptica), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (óptica), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/027-optica-avenida/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -438,11 +600,17 @@ Carpeta: `028-restaurante-el-rincon-de-la-albaida`
 ```text
 Hola, Restaurante El Rincón de la Albaida:
 
-He visto vuestro negocio en Google (restaurante andaluz), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (restaurante andaluz), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/028-restaurante-el-rincon-de-la-albaida/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -454,11 +622,17 @@ Carpeta: `029-escuela-infantil-los-soletes`
 ```text
 Hola, Escuela Infantil Los Soletes:
 
-He visto vuestro negocio en Google (guardería), en Noroeste, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (guardería), en Noroeste, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/029-escuela-infantil-los-soletes/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -470,11 +644,17 @@ Carpeta: `030-restaurante-el-alma-de-antonio`
 ```text
 Hola, Restaurante El Alma de Antonio:
 
-He visto vuestro negocio en Google (restaurante), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (restaurante), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/030-restaurante-el-alma-de-antonio/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -486,11 +666,17 @@ Carpeta: `031-cafeteria-el-cerezo`
 ```text
 Hola, Cafetería El Cerezo:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Norte, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Norte, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/031-cafeteria-el-cerezo/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -502,11 +688,17 @@ Carpeta: `032-clinica-dental-del-valle`
 ```text
 Hola, Clínica Dental del Valle:
 
-He visto vuestro negocio en Google (dentista), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (dentista), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/032-clinica-dental-del-valle/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -518,11 +710,17 @@ Carpeta: `033-estetica-mari-mar`
 ```text
 Hola, Estética Mari Mar:
 
-He visto vuestro negocio en Google (esteticista facial), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (esteticista facial), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/033-estetica-mari-mar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -534,11 +732,17 @@ Carpeta: `034-taberna-de-poniente`
 ```text
 Hola, Taberna de Poniente:
 
-He visto vuestro negocio en Google (bar), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/034-taberna-de-poniente/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -550,11 +754,17 @@ Carpeta: `035-la-despensita`
 ```text
 Hola, La Despensita:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/035-la-despensita/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -566,11 +776,17 @@ Carpeta: `036-victoria-toledano-natural-beauty`
 ```text
 Hola, Victoria Toledano Natural Beauty:
 
-He visto vuestro negocio en Google (centro de estética), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (centro de estética), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/036-victoria-toledano-natural-beauty/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -582,11 +798,17 @@ Carpeta: `037-becerra-peluqueros`
 ```text
 Hola, Becerra Peluqueros:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/037-becerra-peluqueros/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -598,11 +820,17 @@ Carpeta: `038-de-la-fuente-electricidad-del-automovil`
 ```text
 Hola, De La Fuente, Electricidad del Automóvil:
 
-He visto vuestro negocio en Google (taller de automóviles), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de automóviles), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/038-de-la-fuente-electricidad-del-automovil/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -614,11 +842,17 @@ Carpeta: `039-fran-gamez-peluqueria-y-bienestar`
 ```text
 Hola, Fran Gámez Peluquería y bienestar:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/039-fran-gamez-peluqueria-y-bienestar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -630,11 +864,17 @@ Carpeta: `040-carniceria-juani`
 ```text
 Hola, Carnicería Juani:
 
-He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/040-carniceria-juani/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -646,11 +886,17 @@ Carpeta: `041-centro-de-belleza-mimate`
 ```text
 Hola, Centro de Belleza Mimate:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/041-centro-de-belleza-mimate/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -662,11 +908,17 @@ Carpeta: `042-hnos-f-jordan`
 ```text
 Hola, Hnos. F.Jordán:
 
-He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/042-hnos-f-jordan/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -678,11 +930,17 @@ Carpeta: `043-canadu-artesanos`
 ```text
 Hola, Cañadú Artesanos:
 
-He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/043-canadu-artesanos/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -694,11 +952,17 @@ Carpeta: `044-talleres-marquez`
 ```text
 Hola, Talleres Márquez:
 
-He visto vuestro negocio en Google (taller de reparación de automóviles), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de reparación de automóviles), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/044-talleres-marquez/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -710,11 +974,17 @@ Carpeta: `045-centro-de-educacion-infantil-babis`
 ```text
 Hola, Centro De Educación Infantil Babis:
 
-He visto vuestro negocio en Google (centro educativo), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (centro educativo), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/045-centro-de-educacion-infantil-babis/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -726,11 +996,17 @@ Carpeta: `046-fermento-casa-de-panaderos`
 ```text
 Hola, Fermento Casa de Panaderos:
 
-He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/046-fermento-casa-de-panaderos/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -742,11 +1018,17 @@ Carpeta: `047-floristeria-el-encanto-familiar`
 ```text
 Hola, Floristería El Encanto Familiar:
 
-He visto vuestro negocio en Google (floristería), en Noroeste, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Noroeste, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/047-floristeria-el-encanto-familiar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -758,11 +1040,17 @@ Carpeta: `048-centro-veterinario-turrunuelos`
 ```text
 Hola, Centro Veterinario Turruñuelos:
 
-He visto vuestro negocio en Google (veterinario), en Poniente Norte, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (veterinario), en Poniente Norte, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/048-centro-veterinario-turrunuelos/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -774,11 +1062,17 @@ Carpeta: `049-fruteria-mi-huerto`
 ```text
 Hola, Frutería Mi Huerto:
 
-He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/049-fruteria-mi-huerto/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -790,11 +1084,17 @@ Carpeta: `050-fruteria-juan-david`
 ```text
 Hola, Frutería Juan David:
 
-He visto vuestro negocio en Google (tienda de alimentación), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de alimentación), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/050-fruteria-juan-david/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -806,11 +1106,17 @@ Carpeta: `051-banana-coffee`
 ```text
 Hola, BANANA Coffee:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/051-banana-coffee/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -822,11 +1128,17 @@ Carpeta: `052-spot-cafe`
 ```text
 Hola, Spot Café:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/052-spot-cafe/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -838,11 +1150,17 @@ Carpeta: `053-figaro-barber-house`
 ```text
 Hola, Figaro Barber House:
 
-He visto vuestro negocio en Google (barbería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (barbería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/053-figaro-barber-house/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -854,11 +1172,17 @@ Carpeta: `054-fruteria-mi-huerto-2`
 ```text
 Hola, Frutería Mi Huerto 2:
 
-He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/054-fruteria-mi-huerto-2/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -870,11 +1194,17 @@ Carpeta: `055-dc-barber`
 ```text
 Hola, Dc Barber:
 
-He visto vuestro negocio en Google (barbería), en Poniente Sur, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (barbería), en Poniente Sur, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/055-dc-barber/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -886,11 +1216,17 @@ Carpeta: `056-fruteria-la-tropical-ciudad-jardin`
 ```text
 Hola, fruteria La Tropical ciudad jardin:
 
-He visto vuestro negocio en Google (frutería), en Poniente Norte, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Poniente Norte, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/056-fruteria-la-tropical-ciudad-jardin/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -902,11 +1238,17 @@ Carpeta: `057-horno-de-lena-la-tradicion`
 ```text
 Hola, Horno de Leña La Tradición:
 
-He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/057-horno-de-lena-la-tradicion/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -918,11 +1260,17 @@ Carpeta: `058-massamore-pizzeria`
 ```text
 Hola, Massamore Pizzería:
 
-He visto vuestro negocio en Google (pizzería), en Poniente Sur, a unos 2,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pizzería), en Poniente Sur, a unos 2,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/058-massamore-pizzeria/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -934,11 +1282,17 @@ Carpeta: `059-bar-3t`
 ```text
 Hola, Bar 3T:
 
-He visto vuestro negocio en Google (bar), en Poniente Norte, a unos 2,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar), en Poniente Norte, a unos 2,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/059-bar-3t/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -950,11 +1304,17 @@ Carpeta: `060-talleres-ponce-de-leon`
 ```text
 Hola, Talleres Ponce De Leon:
 
-He visto vuestro negocio en Google (taller mecánico), en Noroeste, a unos 2,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller mecánico), en Noroeste, a unos 2,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/060-talleres-ponce-de-leon/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -966,11 +1326,17 @@ Carpeta: `061-talleres-cosano-automocion`
 ```text
 Hola, Talleres Cosano Automocion:
 
-He visto vuestro negocio en Google (taller de automóviles), en Noroeste, a unos 2,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de automóviles), en Noroeste, a unos 2,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/061-talleres-cosano-automocion/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -982,11 +1348,17 @@ Carpeta: `062-mon-botanique`
 ```text
 Hola, Mon Botanique:
 
-He visto vuestro negocio en Google (floristería), en Nte, Sierra, a unos 3,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Nte, Sierra, a unos 3,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/062-mon-botanique/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -998,11 +1370,17 @@ Carpeta: `063-floristeria-la-boutique-de-las-flores-flores-y-e`
 ```text
 Hola, Floristería La Boutique de las Flores Flores y eventos:
 
-He visto vuestro negocio en Google (floristería), en Nte, Sierra, a unos 3,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Nte, Sierra, a unos 3,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/063-floristeria-la-boutique-de-las-flores-flores-y-e/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1014,11 +1392,17 @@ Carpeta: `064-ferreteria-bazar-prieto`
 ```text
 Hola, Ferretería Bazar Prieto:
 
-He visto vuestro negocio en Google (ferretería), en Sur, a unos 3,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Sur, a unos 3,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/064-ferreteria-bazar-prieto/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1030,11 +1414,17 @@ Carpeta: `065-mario-barber`
 ```text
 Hola, Mario Barber:
 
-He visto vuestro negocio en Google (barbería), en Nte, Sierra, a unos 3,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (barbería), en Nte, Sierra, a unos 3,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/065-mario-barber/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1046,11 +1436,17 @@ Carpeta: `066-fruteria-en-cordoba-terra-origen`
 ```text
 Hola, Frutería en Córdoba:
 
-He visto vuestro negocio en Google (frutería), en Levante, a unos 4,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Levante, a unos 4,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/066-fruteria-en-cordoba-terra-origen/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1062,11 +1458,17 @@ Carpeta: `067-rico-pan`
 ```text
 Hola, Rico Pan:
 
-He visto vuestro negocio en Google (panadería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/067-rico-pan/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1078,11 +1480,17 @@ Carpeta: `068-cafe-bar-benavides`
 ```text
 Hola, Café-Bar Benavides:
 
-He visto vuestro negocio en Google (bar restaurante), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar restaurante), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/068-cafe-bar-benavides/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1094,11 +1502,17 @@ Carpeta: `069-la-esquinita-asador`
 ```text
 Hola, La Esquinita & Asador:
 
-He visto vuestro negocio en Google (bar), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/069-la-esquinita-asador/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1110,11 +1524,17 @@ Carpeta: `070-isabel`
 ```text
 Hola, Isabel:
 
-He visto vuestro negocio en Google (tienda de comestibles), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de comestibles), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/070-isabel/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1126,11 +1546,17 @@ Carpeta: `071-peluqueria-ana-atalaya`
 ```text
 Hola, Peluquería Ana Atalaya:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/071-peluqueria-ana-atalaya/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1142,11 +1568,17 @@ Carpeta: `072-peluqueria-ros-celi`
 ```text
 Hola, Peluquería Ros Celi:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/072-peluqueria-ros-celi/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1158,11 +1590,17 @@ Carpeta: `073-maria-jose-fernandez-garcia`
 ```text
 Hola, María José Fernández García:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/073-maria-jose-fernandez-garcia/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1174,11 +1612,17 @@ Carpeta: `074-cafeteria-ulia`
 ```text
 Hola, Cafetería Úlia:
 
-He visto vuestro negocio en Google (cafetería), en Miralbaida, al lado de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/074-cafeteria-ulia/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1190,11 +1634,17 @@ Carpeta: `075-farmacia-azahara`
 ```text
 Hola, Farmacia Azahara:
 
-He visto vuestro negocio en Google (farmacia), en Poniente Norte, a unos 0,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (farmacia), en Poniente Norte, a unos 0,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/075-farmacia-azahara/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1206,11 +1656,17 @@ Carpeta: `076-maria-isabel-santos-exposito`
 ```text
 Hola, María Isabel Santos Expósito:
 
-He visto vuestro negocio en Google (farmacia), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (farmacia), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/076-maria-isabel-santos-exposito/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1222,11 +1678,17 @@ Carpeta: `077-alsara-benavente`
 ```text
 Hola, Alsara Benavente:
 
-He visto vuestro negocio en Google (tienda de alimentación), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de alimentación), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/077-alsara-benavente/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1238,11 +1700,17 @@ Carpeta: `078-centro-privado-de-educacion-infantil-los-compis`
 ```text
 Hola, Centro Privado De Educación Infantil Los Compis:
 
-He visto vuestro negocio en Google (centro de educación preescolar), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (centro de educación preescolar), en Poniente Norte, a unos 0,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/078-centro-privado-de-educacion-infantil-los-compis/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1254,11 +1722,17 @@ Carpeta: `079-restaurante-la-central`
 ```text
 Hola, Restaurante La Central:
 
-He visto vuestro negocio en Google (restaurante de cocina española), en Noroeste, a unos 0,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (restaurante de cocina española), en Noroeste, a unos 0,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/079-restaurante-la-central/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1270,11 +1744,17 @@ Carpeta: `080-otro-rollo`
 ```text
 Hola, Otro Rollo:
 
-He visto vuestro negocio en Google (bar), en Noroeste, a unos 0,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar), en Noroeste, a unos 0,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/080-otro-rollo/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1286,11 +1766,17 @@ Carpeta: `081-gastrobar-el-rincon-de-noa`
 ```text
 Hola, Gastrobar El rincón de noa:
 
-He visto vuestro negocio en Google (restaurante andaluz), en Noroeste, a unos 0,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (restaurante andaluz), en Noroeste, a unos 0,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/081-gastrobar-el-rincon-de-noa/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1302,11 +1788,17 @@ Carpeta: `082-artizza`
 ```text
 Hola, Artizza:
 
-He visto vuestro negocio en Google (pizzería), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pizzería), en Noroeste, a unos 0,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/082-artizza/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1318,11 +1810,17 @@ Carpeta: `083-pizzeria-carlos-cordoba`
 ```text
 Hola, Pizzeria Carlos Cordoba:
 
-He visto vuestro negocio en Google (pizzería), en Noroeste, a unos 1,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pizzería), en Noroeste, a unos 1,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/083-pizzeria-carlos-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1334,11 +1832,17 @@ Carpeta: `084-ferreteria-modesta`
 ```text
 Hola, Ferretería Modesta:
 
-He visto vuestro negocio en Google (ferretería), en Noroeste, a unos 1,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Noroeste, a unos 1,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/084-ferreteria-modesta/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1350,11 +1854,17 @@ Carpeta: `085-urgencias-veterinarias-cordoba-figueroa`
 ```text
 Hola, Urgencias Veterinarias Córdoba Figueroa:
 
-He visto vuestro negocio en Google (veterinario), en Noroeste, a unos 1,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (veterinario), en Noroeste, a unos 1,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/085-urgencias-veterinarias-cordoba-figueroa/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1366,11 +1876,17 @@ Carpeta: `086-mar`
 ```text
 Hola, Mar:
 
-He visto vuestro negocio en Google (peluquería), en Noroeste, a unos 1,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Noroeste, a unos 1,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/086-mar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1382,11 +1898,17 @@ Carpeta: `087-cafeteria-bar-los-olivos-casa-felipe`
 ```text
 Hola, Cafetería bar Los Olivos Casa Felipe:
 
-He visto vuestro negocio en Google (bar restaurante), en Poniente Sur, a unos 1,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar restaurante), en Poniente Sur, a unos 1,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/087-cafeteria-bar-los-olivos-casa-felipe/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1398,11 +1920,17 @@ Carpeta: `088-automecanica-valentin`
 ```text
 Hola, Automecánica Valentín:
 
-He visto vuestro negocio en Google (taller de reparación de automóviles), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de reparación de automóviles), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/088-automecanica-valentin/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1414,11 +1942,17 @@ Carpeta: `089-centro-rapido-cabanas`
 ```text
 Hola, Centro Rápido Cabañas:
 
-He visto vuestro negocio en Google (taller de reparación de automóviles), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de reparación de automóviles), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/089-centro-rapido-cabanas/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1430,11 +1964,17 @@ Carpeta: `090-doyslan-hair-salon`
 ```text
 Hola, Doyslan Hair Salon:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/090-doyslan-hair-salon/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1446,11 +1986,17 @@ Carpeta: `091-olga-requena`
 ```text
 Hola, Olga Requena:
 
-He visto vuestro negocio en Google (tienda de ropa de mujer), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de ropa de mujer), en Poniente Norte, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/091-olga-requena/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1462,11 +2008,17 @@ Carpeta: `092-farmacia-federico-die-martinez`
 ```text
 Hola, Farmacia Federico Die Martínez:
 
-He visto vuestro negocio en Google (farmacia), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (farmacia), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/092-farmacia-federico-die-martinez/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1478,11 +2030,17 @@ Carpeta: `093-moda-tocha`
 ```text
 Hola, Moda Tocha:
 
-He visto vuestro negocio en Google (tienda de ropa de mujer), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de ropa de mujer), en Poniente Sur, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/093-moda-tocha/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1494,11 +2052,17 @@ Carpeta: `094-panaderia-la-catalana-1890`
 ```text
 Hola, Panadería La Catalana, 1890:
 
-He visto vuestro negocio en Google (panadería), en Noroeste, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Noroeste, a unos 1,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/094-panaderia-la-catalana-1890/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1510,11 +2074,17 @@ Carpeta: `095-carniceria-charcuteria-marilo`
 ```text
 Hola, Carnicería Charcutería Marilo:
 
-He visto vuestro negocio en Google (carnicería), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/095-carniceria-charcuteria-marilo/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1526,11 +2096,17 @@ Carpeta: `096-ferreteria-cerezo`
 ```text
 Hola, Ferretería Cerezo:
 
-He visto vuestro negocio en Google (ferretería), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/096-ferreteria-cerezo/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1542,11 +2118,17 @@ Carpeta: `097-frutas-valverde-norena`
 ```text
 Hola, Frutas VALVERDE Noreña:
 
-He visto vuestro negocio en Google (frutería), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/097-frutas-valverde-norena/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1558,11 +2140,17 @@ Carpeta: `098-gestiones-inmobiliarias-arroyo-del-moro`
 ```text
 Hola, Gestiones Inmobiliarias Arroyo del Moro:
 
-He visto vuestro negocio en Google (agencia inmobiliaria), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (agencia inmobiliaria), en Noroeste, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/098-gestiones-inmobiliarias-arroyo-del-moro/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1574,11 +2162,17 @@ Carpeta: `099-taberna-moriles-1970-poniente`
 ```text
 Hola, Taberna Moriles 1970 Poniente:
 
-He visto vuestro negocio en Google (restaurante), en Poniente Norte, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (restaurante), en Poniente Norte, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/099-taberna-moriles-1970-poniente/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1590,11 +2184,17 @@ Carpeta: `100-rafa-raso-peluquero`
 ```text
 Hola, Rafa Raso Peluquero:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/100-rafa-raso-peluquero/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1606,11 +2206,17 @@ Carpeta: `101-taberna-moriles-1970-zoco`
 ```text
 Hola, Taberna Moriles 1970 Zoco:
 
-He visto vuestro negocio en Google (bar restaurante), en Poniente Sur, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar restaurante), en Poniente Sur, a unos 1,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/101-taberna-moriles-1970-zoco/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1622,11 +2228,17 @@ Carpeta: `102-peluqueria-la-peluqueria`
 ```text
 Hola, Peluqueria, La Peluqueria:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/102-peluqueria-la-peluqueria/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1638,11 +2250,17 @@ Carpeta: `103-salon-de-belleza-isaro-cordoba`
 ```text
 Hola, Salón De Belleza Isaro - Córdoba:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/103-salon-de-belleza-isaro-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1654,11 +2272,17 @@ Carpeta: `104-clinica-dental-zoco-cordoba`
 ```text
 Hola, Clínica Dental Zoco Córdoba:
 
-He visto vuestro negocio en Google (clínica dental), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (clínica dental), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/104-clinica-dental-zoco-cordoba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1670,11 +2294,17 @@ Carpeta: `105-mi-tienda`
 ```text
 Hola, Mi Tienda:
 
-He visto vuestro negocio en Google (tienda de ropa), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (tienda de ropa), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/105-mi-tienda/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1686,11 +2316,17 @@ Carpeta: `106-cafeteria-la-manoletina`
 ```text
 Hola, Cafetería La Manoletina:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 1,6 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/106-cafeteria-la-manoletina/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1702,11 +2338,17 @@ Carpeta: `107-tres-hileras`
 ```text
 Hola, Tres Hileras:
 
-He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (panadería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/107-tres-hileras/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1718,11 +2360,17 @@ Carpeta: `108-unicos-estilistas`
 ```text
 Hola, Unicos estilistas:
 
-He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/108-unicos-estilistas/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1734,11 +2382,17 @@ Carpeta: `109-floristeria-jardin`
 ```text
 Hola, Floristería Jardín:
 
-He visto vuestro negocio en Google (floristería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/109-floristeria-jardin/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1750,11 +2404,17 @@ Carpeta: `110-fruteria-hermanos-r-checa`
 ```text
 Hola, Frutería Hermanos R Checa:
 
-He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 1,7 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/110-fruteria-hermanos-r-checa/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1766,11 +2426,17 @@ Carpeta: `111-cafe-javyra`
 ```text
 Hola, Café Javyra:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/111-cafe-javyra/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1782,11 +2448,17 @@ Carpeta: `112-clinica-veterinaria-la-paz`
 ```text
 Hola, Clínica Veterinaria la Paz:
 
-He visto vuestro negocio en Google (veterinario), en Noroeste, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (veterinario), en Noroeste, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/112-clinica-veterinaria-la-paz/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1798,11 +2470,17 @@ Carpeta: `113-pizzeria-il-piccantino`
 ```text
 Hola, Pizzeria Il Piccantino:
 
-He visto vuestro negocio en Google (pizzería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pizzería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/113-pizzeria-il-piccantino/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1814,11 +2492,17 @@ Carpeta: `114-carniceria-manolin-sierra`
 ```text
 Hola, Carnicería Manolín Sierra:
 
-He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/114-carniceria-manolin-sierra/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1830,11 +2514,17 @@ Carpeta: `115-carniceria-toni`
 ```text
 Hola, Carnicería Toñi:
 
-He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/115-carniceria-toni/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1846,11 +2536,17 @@ Carpeta: `116-casa-fran-cerveceria`
 ```text
 Hola, Casa Fran Cervecería:
 
-He visto vuestro negocio en Google (bar restaurante), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (bar restaurante), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/116-casa-fran-cerveceria/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1862,11 +2558,17 @@ Carpeta: `117-ferreteria-sufega-s-l`
 ```text
 Hola, Ferretería Sufega S L:
 
-He visto vuestro negocio en Google (ferretería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/117-ferreteria-sufega-s-l/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1878,11 +2580,17 @@ Carpeta: `118-clinica-dental-dra-mercedes-velasco-martinez`
 ```text
 Hola, Clínica Dental - Dra. Mercedes Velasco Martínez:
 
-He visto vuestro negocio en Google (dentista), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (dentista), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/118-clinica-dental-dra-mercedes-velasco-martinez/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1894,11 +2602,17 @@ Carpeta: `119-clinica-dental-francisco-cordoba-benitez`
 ```text
 Hola, Clínica Dental Francisco Córdoba Benítez:
 
-He visto vuestro negocio en Google (clínica dental), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (clínica dental), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/119-clinica-dental-francisco-cordoba-benitez/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1910,11 +2624,17 @@ Carpeta: `120-carnicerias-pepe`
 ```text
 Hola, Carnicerías Pepe:
 
-He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/120-carnicerias-pepe/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1926,11 +2646,17 @@ Carpeta: `121-ana-a-centro-de-estetica-y-bienestar`
 ```text
 Hola, Ana_a Centro de Estética y Bienestar:
 
-He visto vuestro negocio en Google (centro de estética), en Poniente Norte, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (centro de estética), en Poniente Norte, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/121-ana-a-centro-de-estetica-y-bienestar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1942,11 +2668,17 @@ Carpeta: `122-escuela-de-educacion-infantil-treboles`
 ```text
 Hola, Escuela de Educación Infantil Tréboles:
 
-He visto vuestro negocio en Google (centro de educación preescolar), en Noroeste, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (centro de educación preescolar), en Noroeste, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/122-escuela-de-educacion-infantil-treboles/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1958,11 +2690,17 @@ Carpeta: `123-servandalus-s-l`
 ```text
 Hola, Servandalus S L:
 
-He visto vuestro negocio en Google (taller de automóviles), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de automóviles), en Poniente Sur, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/123-servandalus-s-l/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1974,11 +2712,17 @@ Carpeta: `124-carniceria-mendoza`
 ```text
 Hola, Carnicería Mendoza:
 
-He visto vuestro negocio en Google (carnicería), en Noroeste, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Noroeste, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/124-carniceria-mendoza/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -1990,11 +2734,17 @@ Carpeta: `125-sermacar`
 ```text
 Hola, Sermacar:
 
-He visto vuestro negocio en Google (taller de reparación de automóviles), en Noroeste, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de reparación de automóviles), en Noroeste, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/125-sermacar/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2006,11 +2756,17 @@ Carpeta: `126-ana-lorente-estilista`
 ```text
 Hola, Ana Lorente Estilista:
 
-He visto vuestro negocio en Google (peluquería), en Noroeste, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (peluquería), en Noroeste, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/126-ana-lorente-estilista/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2022,11 +2778,17 @@ Carpeta: `127-krem`
 ```text
 Hola, Krem:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Norte, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Norte, a unos 1,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/127-krem/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2038,11 +2800,17 @@ Carpeta: `128-farmacia-arenas-colomer-13-horas-de-lunes-a-saba`
 ```text
 Hola, Farmacia Arenas Colomer 13 horas De Lunes A Sábado:
 
-He visto vuestro negocio en Google (farmacia), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (farmacia), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/128-farmacia-arenas-colomer-13-horas-de-lunes-a-saba/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2054,11 +2822,17 @@ Carpeta: `129-poniente-administraciones-y-servicios-sc`
 ```text
 Hola, Poniente Administraciones y Servicios,SC:
 
-He visto vuestro negocio en Google (administrador de la propiedad), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (administrador de la propiedad), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/129-poniente-administraciones-y-servicios-sc/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2070,11 +2844,17 @@ Carpeta: `130-frutas-zafra`
 ```text
 Hola, Frutas Zafra:
 
-He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/130-frutas-zafra/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2086,11 +2866,17 @@ Carpeta: `131-farmacia-365-dias-miguel-lozano`
 ```text
 Hola, Farmacia 365 DIAS Miguel Lozano:
 
-He visto vuestro negocio en Google (farmacia), en Noroeste, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (farmacia), en Noroeste, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/131-farmacia-365-dias-miguel-lozano/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2102,11 +2888,17 @@ Carpeta: `132-ferreteria-hermanos-calzada`
 ```text
 Hola, Ferretería Hermanos Calzada:
 
-He visto vuestro negocio en Google (ferretería), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Poniente Sur, a unos 2,0 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/132-ferreteria-hermanos-calzada/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2118,11 +2910,17 @@ Carpeta: `133-cafe-niza`
 ```text
 Hola, Café Niza:
 
-He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/133-cafe-niza/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2134,11 +2932,17 @@ Carpeta: `134-centro-veterinario-parque-sierra`
 ```text
 Hola, Centro Veterinario Parque Sierra:
 
-He visto vuestro negocio en Google (veterinario), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (veterinario), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/134-centro-veterinario-parque-sierra/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2150,11 +2954,17 @@ Carpeta: `135-pasteleria-savoy`
 ```text
 Hola, Pastelería Savoy:
 
-He visto vuestro negocio en Google (pastelería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pastelería), en Poniente Sur, a unos 2,1 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/135-pasteleria-savoy/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2166,11 +2976,17 @@ Carpeta: `136-victoriano-perez-embutidos-artesanos`
 ```text
 Hola, Victoriano Perez Embutidos Artesanos:
 
-He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Poniente Sur, a unos 2,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/136-victoriano-perez-embutidos-artesanos/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2182,11 +2998,17 @@ Carpeta: `137-talleres-fergon`
 ```text
 Hola, Talleres Fergón:
 
-He visto vuestro negocio en Google (taller de automóviles), en Poniente Norte, a unos 2,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de automóviles), en Poniente Norte, a unos 2,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/137-talleres-fergon/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2198,11 +3020,17 @@ Carpeta: `138-floristeria-y-decoracion-aurora`
 ```text
 Hola, Floristería y Decoración Aurora:
 
-He visto vuestro negocio en Google (floristería), en Centro, a unos 2,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Centro, a unos 2,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/138-floristeria-y-decoracion-aurora/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2214,11 +3042,17 @@ Carpeta: `139-ana-sierra-herrera`
 ```text
 Hola, Ana Sierra Herrera:
 
-He visto vuestro negocio en Google (farmacia), en Nte, Sierra, a unos 2,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (farmacia), en Nte, Sierra, a unos 2,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/139-ana-sierra-herrera/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2230,11 +3064,17 @@ Carpeta: `140-ferreteria-industrial-cordobesa-sl`
 ```text
 Hola, Ferretería Industrial Cordobesa Sl:
 
-He visto vuestro negocio en Google (ferretería), en Nte, Sierra, a unos 3,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Nte, Sierra, a unos 3,2 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/140-ferreteria-industrial-cordobesa-sl/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2246,11 +3086,17 @@ Carpeta: `141-talleres-antonio-corpas-ogaban-s-l`
 ```text
 Hola, Talleres Antonio Corpas Ogaban S.L:
 
-He visto vuestro negocio en Google (taller de reparación de automóviles), en Nte, Sierra, a unos 3,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (taller de reparación de automóviles), en Nte, Sierra, a unos 3,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/141-talleres-antonio-corpas-ogaban-s-l/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2262,11 +3108,17 @@ Carpeta: `142-ferreteria-antevi`
 ```text
 Hola, Ferretería Antevi:
 
-He visto vuestro negocio en Google (ferretería), en Nte, Sierra, a unos 3,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (ferretería), en Nte, Sierra, a unos 3,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/142-ferreteria-antevi/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2278,11 +3130,17 @@ Carpeta: `143-singular-brunch-y-cafe`
 ```text
 Hola, SINGULAR - Brunch y café:
 
-He visto vuestro negocio en Google (cafetería), en Centro, a unos 3,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (cafetería), en Centro, a unos 3,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/143-singular-brunch-y-cafe/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2294,11 +3152,17 @@ Carpeta: `144-escuela-infantil-chocolate`
 ```text
 Hola, Escuela Infantil Chocolate:
 
-He visto vuestro negocio en Google (guardería), en Nte, Sierra, a unos 3,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (guardería), en Nte, Sierra, a unos 3,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/144-escuela-infantil-chocolate/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2310,11 +3174,17 @@ Carpeta: `145-manuel-salinas-diaz`
 ```text
 Hola, Manuel Salinas Díaz:
 
-He visto vuestro negocio en Google (frutería), en Sur, a unos 3,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Sur, a unos 3,5 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/145-manuel-salinas-diaz/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2326,11 +3196,17 @@ Carpeta: `146-carnes-gonzalez-enriquez`
 ```text
 Hola, Carnes Gonzalez Enríquez:
 
-He visto vuestro negocio en Google (carnicería), en Centro, a unos 3,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (carnicería), en Centro, a unos 3,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/146-carnes-gonzalez-enriquez/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2342,11 +3218,17 @@ Carpeta: `147-fruteria-medran`
 ```text
 Hola, Frutería Medrán:
 
-He visto vuestro negocio en Google (frutería), en Nte, Sierra, a unos 3,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Nte, Sierra, a unos 3,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/147-fruteria-medran/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2358,11 +3240,17 @@ Carpeta: `148-floristeria-granada`
 ```text
 Hola, Floristería Granada:
 
-He visto vuestro negocio en Google (floristería), en Sur, a unos 3,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Sur, a unos 3,9 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/148-floristeria-granada/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2374,11 +3262,17 @@ Carpeta: `149-enrique-v-el-rey-de-la-fruta`
 ```text
 Hola, Enrique V el rey de la fruta:
 
-He visto vuestro negocio en Google (frutería), en Sur, a unos 4,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (frutería), en Sur, a unos 4,3 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/149-enrique-v-el-rey-de-la-fruta/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
@@ -2390,13 +3284,18 @@ Carpeta: `150-floristeria-encarnita`
 ```text
 Hola, Floristería Encarnita:
 
-He visto vuestro negocio en Google (floristería), en Levante, a unos 4,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (floristería), en Levante, a unos 4,4 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/150-floristeria-encarnita/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián
 ```
-

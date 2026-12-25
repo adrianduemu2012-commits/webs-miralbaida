@@ -1,13 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="90" viewBox="0 0 320 90" role="img" aria-label="Clínica Veterinaria la Paz">
   <defs><style>
-    .n { font: 700 21px 'DM Serif Display', Georgia, 'Times New Roman', serif; fill: #2d3a2f; }
-    .s { font: 600 9px 'Source Sans 3', Arial, sans-serif; fill: #2d3a2f; letter-spacing: 2.2px; opacity:.68; }
+    .n { font: 700 21px Georgia, 'Times New Roman', Times, serif; fill: #2d3a2f; }
+    .s { font: 700 9px system-ui, -apple-system, 'Segoe UI', Arial, sans-serif; fill: #2d3a2f; letter-spacing: 2.2px; }
   </style></defs>
   <rect x="2" y="10" width="70" height="70" rx="20" fill="#e7f1e8" stroke="#9fc2a3" stroke-width="1.5"/>
-  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2d3a2f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <ellipse cx="12" cy="13.5" rx="5" ry="4.5"/>
-        <circle cx="7.5" cy="7.5" r="1.8"/><circle cx="12" cy="6.5" r="1.8"/><circle cx="16.5" cy="7.5" r="1.8"/>
-        <circle cx="12" cy="14.5" r="1.2" fill="#2d3a2f" stroke="none"/></g></g>
-  <text class="n" x="86" y="38">Clínica Veterinaria</text><text class="n" x="86" y="60">la Paz</text>
-  <text class="s" x="86" y="78">CUIDADO ANIMAL</text>
+  <g transform="translate(17,25) scale(1.65)"><g fill="none" stroke="#2d3a2f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="14.5" rx="4.6" ry="4"/><circle cx="7.6" cy="9" r="1.7"/><circle cx="12" cy="7.8" r="1.7"/><circle cx="16.4" cy="9" r="1.7"/><circle cx="12" cy="15.3" r="1.1" fill="#2d3a2f" stroke="none"/></g></g>
+  <text class="n" x="86" y="38">Clínica Veterinaria la</text><text class="n" x="86" y="60">Paz</text>
+  <text class="s" x="86" y="78">VETERINARIO</text>
 </svg>

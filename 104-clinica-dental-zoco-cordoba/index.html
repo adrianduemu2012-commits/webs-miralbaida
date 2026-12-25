@@ -3,19 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Clínica Dental Zoco Córdoba en Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba. Salud y clínica en Poniente Sur, Córdoba. Teléfono 957 23 27 48.">
+<meta name="description" content="Clínica Dental Zoco Córdoba en Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba. Clínica dental en Poniente Sur, Córdoba. Teléfono 957 23 27 48.">
 <meta name="theme-color" content="#f5fafa">
-<title>Clínica Dental Zoco Córdoba | Salud y clínica en Córdoba</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Clínica Dental Zoco Córdoba | Poniente Sur, Córdoba</title>
 <link rel="stylesheet" href="styles.css">
+<!-- EDITABLE: paleta de colores propia -->
 <style>
   :root{--accent:#9bc5c0;--accent-2:#e5f1f0;--wash:#f5fafa;--accent-deep:#2a3837;}
   .hero-note span,.point-mark{color:var(--accent-deep)}
   .hero-note span{background:var(--accent)}
 </style>
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<noscript><style>.menu-btn{display:none!important}.nav-links{display:flex!important;flex-wrap:wrap!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#inicio">Saltar al contenido</a>
@@ -23,9 +22,9 @@
 
 <header class="site-header">
   <div class="nav container">
-    <a class="brand" href="#inicio"><img class="brand-logo" src="logo.svg" alt="Logo de Clínica Dental Zoco Córdoba"></a>
+    <a class="brand" href="#inicio" aria-label="Inicio – Clínica Dental Zoco Córdoba"><img class="brand-logo" src="logo.svg" alt="Logo de Clínica Dental Zoco Córdoba"></a>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg class="ico-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
       <a href="#servicios">Servicios</a>
       <a href="#sobre">El local</a>
       <a href="#contacto">Contacto</a>
@@ -35,22 +34,24 @@
 </header>
 
 <main id="inicio" tabindex="-1">
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy reveal">
-        <h1>Cuidamos de ti <em>con cercanía</em>.</h1>
-        <p class="hero-lead">Atención profesional en un entorno tranquilo, con tiempo para escucharte y explicarte cada paso.</p>
+        <h1 id="hero-title">Tu clínica dental, <em>cerca de ti</em>.</h1>
+        <p class="hero-lead">Clínica dental en Poniente Sur. Llámanos o escríbenos por WhatsApp para cualquier consulta.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://wa.me/34957232748" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/34957232748" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
           <a class="btn btn-outline" href="tel:+34957232748">Llamar al 957 23 27 48</a>
         </div>
-        <p class="hero-note"><span></span>Atención profesional · Cita previa</p>
+        <p class="hero-note"><span></span>Poniente Sur · Córdoba</p>
+        <!-- EDITABLE: puedes añadir una foto real del local así:
+        <figure class="hero-photo"><img src="foto-local.jpg" alt="Foto de Clínica Dental Zoco Córdoba" width="800" height="600"></figure> -->
       </div>
 
-      <aside class="hero-card reveal d2">
+      <aside class="hero-card reveal d2" aria-label="Datos de contacto">
         <div class="hero-card-top">
-          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
-          <div class="badge">Salud y clínica</div>
+          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" width="132" height="74" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
+          <div class="badge">Clínica dental</div>
         </div>
         <ul class="info-list">
           <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong>Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba</div></li>
@@ -63,7 +64,7 @@
 
   <div class="local-strip">
     <div class="container">
-      <p>En el barrio, cerca de ti, con trato directo.</p>
+      <p>Clínica dental en Poniente Sur, con trato directo y cerca de ti.</p>
       <div class="chips">
         <span class="chip">Poniente Sur</span>
         <span class="chip">Clínica dental</span>
@@ -72,90 +73,90 @@
     </div>
   </div>
 
-  <section class="section" id="servicios">
+  <section class="section" id="servicios" aria-labelledby="servicios-title">
     <div class="container">
       <div class="section-head reveal">
-        <h2>Servicios para el <em>día a día</em></h2>
-        <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
+        <h2 id="servicios-title">Servicios y <em>trato cercano</em></h2>
+        <p>Esta maqueta se puede adaptar a los servicios y detalles reales de Clínica Dental Zoco Córdoba. Aquí tienes lo básico para empezar.</p>
       </div>
       <div class="services-grid">
         <article class="service reveal d1">
-          <h3>Primera consulta y valoración</h3>
-          <p>Escuchamos tu consulta y valoramos qué necesitas antes de empezar.</p>
+          <h3>Clínica dental</h3>
+          <p>Consulta lo que necesites sobre clínica dental en Poniente Sur; te atendemos por teléfono o WhatsApp.</p>
         </article>
         <article class="service reveal d2">
-          <h3>Tratamientos a medida</h3>
-          <p>Cada plan se ajusta a tu caso, sin soluciones genéricas.</p>
+          <h3>Contacto directo</h3>
+          <p>Puedes llamarnos o escribirnos por WhatsApp para cualquier consulta.</p>
         </article>
         <article class="service reveal d3">
-          <h3>Higiene y prevención</h3>
-          <p>Consejos prácticos para cuidarte también en casa.</p>
+          <h3>En Poniente Sur</h3>
+          <p>Estamos en Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba.</p>
         </article>
         <article class="service reveal d4">
-          <h3>Seguimiento personalizado</h3>
-          <p>Revisamos la evolución y resolvemos tus dudas.</p>
+          <h3>Maqueta editable</h3>
+          <p>Aquí puedes añadir los servicios, productos y detalles que quieras destacar.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="sobre">
+  <section class="section section-alt" id="sobre" aria-labelledby="sobre-title">
     <div class="container about-wrap">
       <div class="about-panel reveal">
-        <h2>Un sitio de barrio, <em>de confianza</em></h2>
-        <p>Estamos en Poniente Sur, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
-        <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
+        <h2 id="sobre-title">Clínica dental <em>en Poniente Sur</em></h2>
+        <p>Clínica Dental Zoco Córdoba · clínica dental en Poniente Sur. Estamos en Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba.</p>
+        <p>Esta web es una plantilla de ejemplo editable: los textos, las fotos, los servicios y el logo se pueden adaptar a tu negocio.</p>
       </div>
       <div class="about-points">
           <div class="point reveal d1">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Escribe o llama</h3>
-              <p>Escríbenos o llámanos y te damos una hora disponible.</p>
+              <h3>Dónde estamos</h3>
+              <p>Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba.</p>
             </div>
           </div>
           <div class="point reveal d2">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Te damos hora sin esperas</h3>
-              <p>Con claridad, antes de decidir nada.</p>
+              <h3>Cómo contactar</h3>
+              <p>Teléfono 957 23 27 48 o WhatsApp. También puedes abrir el mapa desde esta página.</p>
             </div>
           </div>
           <div class="point reveal d3">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Atención clara y cuidadosa</h3>
-              <p>Con atención cercana y sin prisas.</p>
+              <h3>Plantilla editable</h3>
+              <p>Se pueden cambiar los textos, los servicios y el logo, y añadir fotos reales del local.</p>
             </div>
           </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contacto">
+  <section class="section" id="contacto" aria-labelledby="contacto-title">
     <div class="container contact-wrap">
       <div class="contact-card reveal">
-        <h2>Estamos <em>a un mensaje</em></h2>
-        <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
+        <h2 id="contacto-title">Estamos <em>a un mensaje</em></h2>
+        <p>Llámanos o escríbenos por WhatsApp para cualquier consulta.</p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="https://wa.me/34957232748" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/34957232748" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a class="btn btn-outline" href="tel:+34957232748">Llamar</a>
         </div>
         <ul class="contact-details">
           <li><b>Dirección</b>Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba</li>
           <li><b>Teléfono</b><a href="tel:+34957232748">957 23 27 48</a></li>
-          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Dental%20Zoco%20C%C3%B3rdoba%2C%20Av.%20de%20Manolete%2C%2014%2C%201%C2%AA%20planta%2C%20puerta%201%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Abrir en Google Maps</a></li>
+          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dental%20Zoco%20C%C3%B3rdoba%2C%20Av.%20de%20Manolete%2C%2014%2C%201%C2%AA%20planta%2C%20puerta%201%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></li>
         </ul>
       </div>
 
       <div class="map-card reveal d2">
         <div>
-          <p class="big">Te esperamos en Poniente Sur</p>
-          <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
+          <p class="big">Dónde estamos en Poniente Sur</p>
+          <p>Estamos en Poniente Sur. Si no conoces la zona, abre el mapa para ver la ubicación exacta.</p>
         </div>
-        <div class="map-placeholder" aria-label="Ubicación aproximada">
+        <a class="map-placeholder" href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dental%20Zoco%20C%C3%B3rdoba%2C%20Av.%20de%20Manolete%2C%2014%2C%201%C2%AA%20planta%2C%20puerta%201%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer" aria-label="Abrir ubicación de Clínica Dental Zoco Córdoba en Google Maps">
           <div class="pin"><strong>Clínica Dental Zoco Córdoba</strong>Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba</div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -163,16 +164,19 @@
 
 <footer>
   <div class="container footer-row">
-    <p>© Clínica Dental Zoco Córdoba · Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: textos, fotos, servicios y logo se pueden adaptar.</span></span></p>
+    <p>© Clínica Dental Zoco Córdoba · Av. de Manolete, 14, 1ª planta, puerta 1, Poniente Sur, 14005 Córdoba<br><span>Web informativa. Para cualquier consulta, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: se pueden adaptar textos, servicios y logo, y añadir fotos.</span></span></p>
     <div class="footer-links">
       <a href="tel:+34957232748">Llamar</a>
-      <a href="https://wa.me/34957232748" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica%20Dental%20Zoco%20C%C3%B3rdoba%2C%20Av.%20de%20Manolete%2C%2014%2C%201%C2%AA%20planta%2C%20puerta%201%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a>
+      <a href="https://wa.me/34957232748" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Cl%C3%ADnica%20Dental%20Zoco%20C%C3%B3rdoba%2C%20Av.%20de%20Manolete%2C%2014%2C%201%C2%AA%20planta%2C%20puerta%201%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
     </div>
   </div>
 </footer>
 
-<a class="mobile-cta" href="https://wa.me/34957232748" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<div class="mobile-cta" role="group" aria-label="Contacto rápido">
+  <a class="cta-call" href="tel:+34957232748">Llamar</a>
+  <a class="cta-wa" href="https://wa.me/34957232748" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</div>
 <script src="script.js"></script>
 </body>
 </html>

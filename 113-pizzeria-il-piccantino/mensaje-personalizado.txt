@@ -1,10 +1,16 @@
 Hola, Pizzeria Il Piccantino:
 
-He visto vuestro negocio en Google (pizzería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, vuestros servicios y vuestro teléfono para que veáis cómo quedaría; si os interesa, os la enseño sin compromiso.
+He visto vuestro negocio en Google (pizzería), en Poniente Sur, a unos 1,8 km de Miralbaida, y me he dado cuenta de que todavía no tenéis web propia. Me he tomado la libertad de prepararos una maqueta con vuestro nombre, la categoría de vuestra ficha y vuestro teléfono para que veáis cómo quedaría (es una plantilla de ejemplo editable):
+https://adrianduemu2012-commits.github.io/webs-miralbaida/113-pizzeria-il-piccantino/
 
-Es una web ligera, adaptada a móvil, con animaciones al bajar y subir y botones directos de llamada y WhatsApp. El diseño y el desarrollo son 250 €, y si queréis me encargo yo de publicarla y dejarla funcionando por 50 € más.
+*Planes:*
+- *Web básica (maqueta como la del enlace):* 250 € — diseño adaptado a móvil, secciones de presentación y contacto, botones de llamada y WhatsApp, animaciones y ubicación.
+- *Puesta en marcha (opcional):* +50 € — publicación, dominio/enlace, configuración y dejarla funcionando.
+- *Mantenimiento (opcional):* 15 €/mes — cambios de textos/fotos y soporte.
 
-Si te encaja, la ajustamos a vuestro gusto y la dejamos lista.
+Os dejo también este PDF con más opciones y detalles por si queréis revisarlo: https://files.catbox.moe/gdujko.pdf
+
+Si os encaja, la ajustamos a vuestro gusto y la dejamos lista, sin compromiso.
 
 Un saludo,
 Adrián

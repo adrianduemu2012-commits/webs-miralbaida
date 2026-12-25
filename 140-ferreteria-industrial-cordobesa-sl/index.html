@@ -3,19 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ferretería Industrial Cordobesa Sl en C. la Palmera, 18, Nte. Sierra, 14006 Córdoba. Carpintería y ferretería en Nte. Sierra, Córdoba. Teléfono 957 27 75 75.">
+<meta name="description" content="Ferretería Industrial Cordobesa Sl en C. la Palmera, 18, Nte. Sierra, 14006 Córdoba. Ferretería en Nte. Sierra, Córdoba. Teléfono 957 27 75 75.">
 <meta name="theme-color" content="#faf8f5">
-<title>Ferretería Industrial Cordobesa Sl | Carpintería y ferretería en Córdoba</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Ferretería Industrial Cordobesa Sl | Nte. Sierra, Córdoba</title>
 <link rel="stylesheet" href="styles.css">
+<!-- EDITABLE: paleta de colores propia -->
 <style>
   :root{--accent:#c9b29a;--accent-2:#f1ebe4;--wash:#faf8f5;--accent-deep:#3a332d;}
   .hero-note span,.point-mark{color:var(--accent-deep)}
   .hero-note span{background:var(--accent)}
 </style>
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<noscript><style>.menu-btn{display:none!important}.nav-links{display:flex!important;flex-wrap:wrap!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#inicio">Saltar al contenido</a>
@@ -23,9 +22,9 @@
 
 <header class="site-header">
   <div class="nav container">
-    <a class="brand" href="#inicio"><img class="brand-logo" src="logo.svg" alt="Logo de Ferretería Industrial Cordobesa Sl"></a>
+    <a class="brand" href="#inicio" aria-label="Inicio – Ferretería Industrial Cordobesa Sl"><img class="brand-logo" src="logo.svg" alt="Logo de Ferretería Industrial Cordobesa Sl"></a>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg class="ico-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
       <a href="#servicios">Servicios</a>
       <a href="#sobre">El local</a>
       <a href="#contacto">Contacto</a>
@@ -35,22 +34,24 @@
 </header>
 
 <main id="inicio" tabindex="-1">
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy reveal">
-        <h1>Soluciones hechas <em>para durar</em>.</h1>
-        <p class="hero-lead">Materiales, herramientas y trabajo artesano para arreglar, reformar o crear lo que necesitas.</p>
+        <h1 id="hero-title">Ferretería de barrio, <em>cerca de ti</em>.</h1>
+        <p class="hero-lead">Ferretería en Nte. Sierra. Llámanos o escríbenos por WhatsApp para cualquier consulta.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://wa.me/34957277575" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/34957277575" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
           <a class="btn btn-outline" href="tel:+34957277575">Llamar al 957 27 75 75</a>
         </div>
-        <p class="hero-note"><span></span>Trabajo bien hecho · A medida</p>
+        <p class="hero-note"><span></span>Nte. Sierra · Córdoba</p>
+        <!-- EDITABLE: puedes añadir una foto real del local así:
+        <figure class="hero-photo"><img src="foto-local.jpg" alt="Foto de Ferretería Industrial Cordobesa Sl" width="800" height="600"></figure> -->
       </div>
 
-      <aside class="hero-card reveal d2">
+      <aside class="hero-card reveal d2" aria-label="Datos de contacto">
         <div class="hero-card-top">
-          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
-          <div class="badge">Carpintería y ferretería</div>
+          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" width="132" height="74" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
+          <div class="badge">Ferretería</div>
         </div>
         <ul class="info-list">
           <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong>C. la Palmera, 18, Nte. Sierra, 14006 Córdoba</div></li>
@@ -63,7 +64,7 @@
 
   <div class="local-strip">
     <div class="container">
-      <p>En el barrio, cerca de ti, con trato directo.</p>
+      <p>Ferretería en Nte. Sierra, con trato directo y cerca de ti.</p>
       <div class="chips">
         <span class="chip">Nte. Sierra</span>
         <span class="chip">Ferretería</span>
@@ -72,90 +73,90 @@
     </div>
   </div>
 
-  <section class="section" id="servicios">
+  <section class="section" id="servicios" aria-labelledby="servicios-title">
     <div class="container">
       <div class="section-head reveal">
-        <h2>Servicios para el <em>día a día</em></h2>
-        <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
+        <h2 id="servicios-title">Servicios y <em>trato cercano</em></h2>
+        <p>Esta maqueta se puede adaptar a los servicios y detalles reales de Ferretería Industrial Cordobesa Sl. Aquí tienes lo básico para empezar.</p>
       </div>
       <div class="services-grid">
         <article class="service reveal d1">
-          <h3>Trabajos a medida</h3>
-          <p>Cortes, ajustes y piezas preparadas para lo que necesitas.</p>
+          <h3>Ferretería</h3>
+          <p>Consulta lo que necesites sobre ferretería en Nte. Sierra; te atendemos por teléfono o WhatsApp.</p>
         </article>
         <article class="service reveal d2">
-          <h3>Herramientas y materiales</h3>
-          <p>De lo básico a lo específico, con consejo sobre qué encaja mejor.</p>
+          <h3>Contacto directo</h3>
+          <p>Puedes llamarnos o escribirnos por WhatsApp para cualquier consulta.</p>
         </article>
         <article class="service reveal d3">
-          <h3>Reparaciones y arreglos</h3>
-          <p>Soluciones prácticas para esos arreglos que se hacen en casa.</p>
+          <h3>En Nte. Sierra</h3>
+          <p>Estamos en C. la Palmera, 18, Nte. Sierra, 14006 Córdoba.</p>
         </article>
         <article class="service reveal d4">
-          <h3>Asesoramiento técnico</h3>
-          <p>Cuéntanos el proyecto y te ayudamos a elegir material.</p>
+          <h3>Maqueta editable</h3>
+          <p>Aquí puedes añadir los servicios, productos y detalles que quieras destacar.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="sobre">
+  <section class="section section-alt" id="sobre" aria-labelledby="sobre-title">
     <div class="container about-wrap">
       <div class="about-panel reveal">
-        <h2>Un sitio de barrio, <em>de confianza</em></h2>
-        <p>Estamos en Nte. Sierra, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
-        <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
+        <h2 id="sobre-title">Ferretería <em>en Nte. Sierra</em></h2>
+        <p>Ferretería Industrial Cordobesa Sl · ferretería en Nte. Sierra. Estamos en C. la Palmera, 18, Nte. Sierra, 14006 Córdoba.</p>
+        <p>Esta web es una plantilla de ejemplo editable: los textos, las fotos, los servicios y el logo se pueden adaptar a tu negocio.</p>
       </div>
       <div class="about-points">
           <div class="point reveal d1">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Cuéntanos el proyecto</h3>
-              <p>Con un croquis o la pieza vieja nos basta para orientarte.</p>
+              <h3>Dónde estamos</h3>
+              <p>C. la Palmera, 18, Nte. Sierra, 14006 Córdoba.</p>
             </div>
           </div>
           <div class="point reveal d2">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Buscamos la mejor solución</h3>
-              <p>Te decimos qué material funciona mejor y para qué sirve.</p>
+              <h3>Cómo contactar</h3>
+              <p>Teléfono 957 27 75 75 o WhatsApp. También puedes abrir el mapa desde esta página.</p>
             </div>
           </div>
           <div class="point reveal d3">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Lo dejamos bien hecho</h3>
-              <p>Sin comprar de más, con lo justo para tu trabajo.</p>
+              <h3>Plantilla editable</h3>
+              <p>Se pueden cambiar los textos, los servicios y el logo, y añadir fotos reales del local.</p>
             </div>
           </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contacto">
+  <section class="section" id="contacto" aria-labelledby="contacto-title">
     <div class="container contact-wrap">
       <div class="contact-card reveal">
-        <h2>Estamos <em>a un mensaje</em></h2>
-        <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
+        <h2 id="contacto-title">Estamos <em>a un mensaje</em></h2>
+        <p>Llámanos o escríbenos por WhatsApp para cualquier consulta.</p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="https://wa.me/34957277575" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/34957277575" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a class="btn btn-outline" href="tel:+34957277575">Llamar</a>
         </div>
         <ul class="contact-details">
           <li><b>Dirección</b>C. la Palmera, 18, Nte. Sierra, 14006 Córdoba</li>
           <li><b>Teléfono</b><a href="tel:+34957277575">957 27 75 75</a></li>
-          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20Industrial%20Cordobesa%20Sl%2C%20C.%20la%20Palmera%2C%2018%2C%20Nte.%20Sierra%2C%2014006%20C%C3%B3rdoba" target="_blank" rel="noopener">Abrir en Google Maps</a></li>
+          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Ferreter%C3%ADa%20Industrial%20Cordobesa%20Sl%2C%20C.%20la%20Palmera%2C%2018%2C%20Nte.%20Sierra%2C%2014006%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></li>
         </ul>
       </div>
 
       <div class="map-card reveal d2">
         <div>
-          <p class="big">Te esperamos en Nte. Sierra</p>
-          <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
+          <p class="big">Dónde estamos en Nte. Sierra</p>
+          <p>Estamos en Nte. Sierra. Si no conoces la zona, abre el mapa para ver la ubicación exacta.</p>
         </div>
-        <div class="map-placeholder" aria-label="Ubicación aproximada">
+        <a class="map-placeholder" href="https://www.google.com/maps/search/?api=1&amp;query=Ferreter%C3%ADa%20Industrial%20Cordobesa%20Sl%2C%20C.%20la%20Palmera%2C%2018%2C%20Nte.%20Sierra%2C%2014006%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer" aria-label="Abrir ubicación de Ferretería Industrial Cordobesa Sl en Google Maps">
           <div class="pin"><strong>Ferretería Industrial Cordobesa Sl</strong>C. la Palmera, 18, Nte. Sierra, 14006 Córdoba</div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -163,16 +164,19 @@
 
 <footer>
   <div class="container footer-row">
-    <p>© Ferretería Industrial Cordobesa Sl · C. la Palmera, 18, Nte. Sierra, 14006 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: textos, fotos, servicios y logo se pueden adaptar.</span></span></p>
+    <p>© Ferretería Industrial Cordobesa Sl · C. la Palmera, 18, Nte. Sierra, 14006 Córdoba<br><span>Web informativa. Para cualquier consulta, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: se pueden adaptar textos, servicios y logo, y añadir fotos.</span></span></p>
     <div class="footer-links">
       <a href="tel:+34957277575">Llamar</a>
-      <a href="https://wa.me/34957277575" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Ferreter%C3%ADa%20Industrial%20Cordobesa%20Sl%2C%20C.%20la%20Palmera%2C%2018%2C%20Nte.%20Sierra%2C%2014006%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a>
+      <a href="https://wa.me/34957277575" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Ferreter%C3%ADa%20Industrial%20Cordobesa%20Sl%2C%20C.%20la%20Palmera%2C%2018%2C%20Nte.%20Sierra%2C%2014006%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
     </div>
   </div>
 </footer>
 
-<a class="mobile-cta" href="https://wa.me/34957277575" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<div class="mobile-cta" role="group" aria-label="Contacto rápido">
+  <a class="cta-call" href="tel:+34957277575">Llamar</a>
+  <a class="cta-wa" href="https://wa.me/34957277575" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</div>
 <script src="script.js"></script>
 </body>
 </html>

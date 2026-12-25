@@ -3,19 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Centro Rápido Cabañas en C. San Adolfo, 2, Poniente Sur, 14005 Córdoba. Taller y automoción en Poniente Sur, Córdoba. Teléfono 957 23 29 30.">
+<meta name="description" content="Centro Rápido Cabañas en C. San Adolfo, 2, Poniente Sur, 14005 Córdoba. Taller de reparación de automóviles en Poniente Sur, Córdoba. Teléfono 957 23 29 30.">
 <meta name="theme-color" content="#f5f9fb">
-<title>Centro Rápido Cabañas | Taller y automoción en Córdoba</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Centro Rápido Cabañas | Taller de reparación de automóviles en Córdoba</title>
 <link rel="stylesheet" href="styles.css">
+<!-- EDITABLE: paleta de colores propia -->
 <style>
   :root{--accent:#93b7c8;--accent-2:#e3eef3;--wash:#f5f9fb;--accent-deep:#28343a;}
   .hero-note span,.point-mark{color:var(--accent-deep)}
   .hero-note span{background:var(--accent)}
 </style>
-  <link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<noscript><style>.menu-btn{display:none!important}.nav-links{display:flex!important;flex-wrap:wrap!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip-link" href="#inicio">Saltar al contenido</a>
@@ -23,9 +22,9 @@
 
 <header class="site-header">
   <div class="nav container">
-    <a class="brand" href="#inicio"><img class="brand-logo" src="logo.svg" alt="Logo de Centro Rápido Cabañas"></a>
+    <a class="brand" href="#inicio" aria-label="Inicio – Centro Rápido Cabañas"><img class="brand-logo" src="logo.svg" alt="Logo de Centro Rápido Cabañas"></a>
     <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg class="ico-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="ico-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <nav class="nav-links" id="navLinks">
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
       <a href="#servicios">Servicios</a>
       <a href="#sobre">El local</a>
       <a href="#contacto">Contacto</a>
@@ -35,22 +34,24 @@
 </header>
 
 <main id="inicio" tabindex="-1">
-  <section class="hero">
+  <section class="hero" aria-labelledby="hero-title">
     <div class="container hero-grid">
       <div class="hero-copy reveal">
-        <h1>Tu coche, <em>en buenas manos</em>.</h1>
-        <p class="hero-lead">Revisión, reparación y mantenimiento con criterio y transparencia, para que vuelvas a rodar tranquilo.</p>
+        <h1 id="hero-title">Taller de barrio, <em>cerca de ti</em>.</h1>
+        <p class="hero-lead">Taller de reparación de automóviles en Poniente Sur. Llámanos o escríbenos por WhatsApp para cualquier consulta.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="https://wa.me/34957232930" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/34957232930" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
           <a class="btn btn-outline" href="tel:+34957232930">Llamar al 957 23 29 30</a>
         </div>
-        <p class="hero-note"><span></span>Diagnóstico · Presupuesto transparente</p>
+        <p class="hero-note"><span></span>Poniente Sur · Córdoba</p>
+        <!-- EDITABLE: puedes añadir una foto real del local así:
+        <figure class="hero-photo"><img src="foto-local.jpg" alt="Foto de Centro Rápido Cabañas" width="800" height="600"></figure> -->
       </div>
 
-      <aside class="hero-card reveal d2">
+      <aside class="hero-card reveal d2" aria-label="Datos de contacto">
         <div class="hero-card-top">
-          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
-          <div class="badge">Taller y automoción</div>
+          <div class="big-mark"><img src="logo.svg" alt="" aria-hidden="true" width="132" height="74" style="width:100%;height:100%;object-fit:contain;border-radius:16px"></div>
+          <div class="badge">Taller de reparación de automóviles</div>
         </div>
         <ul class="info-list">
           <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></svg></span><div><strong>Dirección</strong>C. San Adolfo, 2, Poniente Sur, 14005 Córdoba</div></li>
@@ -63,7 +64,7 @@
 
   <div class="local-strip">
     <div class="container">
-      <p>En el barrio, cerca de ti, con trato directo.</p>
+      <p>Taller de reparación de automóviles en Poniente Sur, con trato directo y cerca de ti.</p>
       <div class="chips">
         <span class="chip">Poniente Sur</span>
         <span class="chip">Taller de reparación de automóviles</span>
@@ -72,90 +73,90 @@
     </div>
   </div>
 
-  <section class="section" id="servicios">
+  <section class="section" id="servicios" aria-labelledby="servicios-title">
     <div class="container">
       <div class="section-head reveal">
-        <h2>Servicios para el <em>día a día</em></h2>
-        <p>Lo esencial, bien hecho. Si tienes alguna consulta, escríbenos y te respondemos lo antes posible.</p>
+        <h2 id="servicios-title">Servicios y <em>trato cercano</em></h2>
+        <p>Esta maqueta se puede adaptar a los servicios y detalles reales de Centro Rápido Cabañas. Aquí tienes lo básico para empezar.</p>
       </div>
       <div class="services-grid">
         <article class="service reveal d1">
-          <h3>Revisión y mantenimiento</h3>
-          <p>Revisamos el coche con calma y te contamos qué necesita, sin sorpresas.</p>
+          <h3>Taller de reparación de automóviles</h3>
+          <p>Consulta lo que necesites sobre taller de reparación de automóviles en Poniente Sur; te atendemos por teléfono o WhatsApp.</p>
         </article>
         <article class="service reveal d2">
-          <h3>Mecánica y diagnóstico</h3>
-          <p>Si algo no va bien, buscamos la causa antes de proponerte nada.</p>
+          <h3>Contacto directo</h3>
+          <p>Puedes llamarnos o escribirnos por WhatsApp para cualquier consulta.</p>
         </article>
         <article class="service reveal d3">
-          <h3>Chapa, pintura y carrocería</h3>
-          <p>Arreglos de chapa y acabados para dejarlo como nuevo.</p>
+          <h3>En Poniente Sur</h3>
+          <p>Estamos en C. San Adolfo, 2, Poniente Sur, 14005 Córdoba.</p>
         </article>
         <article class="service reveal d4">
-          <h3>Electricidad del automóvil</h3>
-          <p>Batería, luces y averías eléctricas, con diagnóstico claro.</p>
+          <h3>Maqueta editable</h3>
+          <p>Aquí puedes añadir los servicios, productos y detalles que quieras destacar.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="sobre">
+  <section class="section section-alt" id="sobre" aria-labelledby="sobre-title">
     <div class="container about-wrap">
       <div class="about-panel reveal">
-        <h2>Un sitio de barrio, <em>de confianza</em></h2>
-        <p>Estamos en Poniente Sur, para que tengas cerca un sitio donde te atiendan bien y sin complicaciones.</p>
-        <p>Nos gusta hacer las cosas con calma, explicar lo que haga falta y que salgas con la sensación de haber elegido bien.</p>
+        <h2 id="sobre-title">Taller de reparación de automóviles <em>en Poniente Sur</em></h2>
+        <p>Centro Rápido Cabañas · taller de reparación de automóviles en Poniente Sur. Estamos en C. San Adolfo, 2, Poniente Sur, 14005 Córdoba.</p>
+        <p>Esta web es una plantilla de ejemplo editable: los textos, las fotos, los servicios y el logo se pueden adaptar a tu negocio.</p>
       </div>
       <div class="about-points">
           <div class="point reveal d1">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Cuéntanos qué te pasa</h3>
-              <p>Llámanos o pásate y describimos contigo el problema.</p>
+              <h3>Dónde estamos</h3>
+              <p>C. San Adolfo, 2, Poniente Sur, 14005 Córdoba.</p>
             </div>
           </div>
           <div class="point reveal d2">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Presupuesto claro antes de empezar</h3>
-              <p>Antes de tocar nada, sabes qué se va a hacer y cuánto cuesta.</p>
+              <h3>Cómo contactar</h3>
+              <p>Teléfono 957 23 29 30 o WhatsApp. También puedes abrir el mapa desde esta página.</p>
             </div>
           </div>
           <div class="point reveal d3">
             <div class="point-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
             <div>
-              <h3>Recoges tu coche a punto</h3>
-              <p>Recoges el coche con el trabajo explicado y sin letra pequeña.</p>
+              <h3>Plantilla editable</h3>
+              <p>Se pueden cambiar los textos, los servicios y el logo, y añadir fotos reales del local.</p>
             </div>
           </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="contacto">
+  <section class="section" id="contacto" aria-labelledby="contacto-title">
     <div class="container contact-wrap">
       <div class="contact-card reveal">
-        <h2>Estamos <em>a un mensaje</em></h2>
-        <p>Llámanos o escríbenos por WhatsApp. Te atendemos personalmente y te contamos lo que necesites.</p>
+        <h2 id="contacto-title">Estamos <em>a un mensaje</em></h2>
+        <p>Llámanos o escríbenos por WhatsApp para cualquier consulta.</p>
         <div class="contact-actions">
-          <a class="btn btn-primary" href="https://wa.me/34957232930" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn-primary" href="https://wa.me/34957232930" target="_blank" rel="noopener noreferrer">WhatsApp</a>
           <a class="btn btn-outline" href="tel:+34957232930">Llamar</a>
         </div>
         <ul class="contact-details">
           <li><b>Dirección</b>C. San Adolfo, 2, Poniente Sur, 14005 Córdoba</li>
           <li><b>Teléfono</b><a href="tel:+34957232930">957 23 29 30</a></li>
-          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&query=Centro%20R%C3%A1pido%20Caba%C3%B1as%2C%20C.%20San%20Adolfo%2C%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Abrir en Google Maps</a></li>
+          <li><b>Cómo llegar</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20R%C3%A1pido%20Caba%C3%B1as%2C%20C.%20San%20Adolfo%2C%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a></li>
         </ul>
       </div>
 
       <div class="map-card reveal d2">
         <div>
-          <p class="big">Te esperamos en Poniente Sur</p>
-          <p>En pleno barrio, con acceso fácil. Si vienes por primera vez, abre el mapa y llegas en un momento.</p>
+          <p class="big">Dónde estamos en Poniente Sur</p>
+          <p>Estamos en Poniente Sur. Si no conoces la zona, abre el mapa para ver la ubicación exacta.</p>
         </div>
-        <div class="map-placeholder" aria-label="Ubicación aproximada">
+        <a class="map-placeholder" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20R%C3%A1pido%20Caba%C3%B1as%2C%20C.%20San%20Adolfo%2C%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer" aria-label="Abrir ubicación de Centro Rápido Cabañas en Google Maps">
           <div class="pin"><strong>Centro Rápido Cabañas</strong>C. San Adolfo, 2, Poniente Sur, 14005 Córdoba</div>
-        </div>
+        </a>
       </div>
     </div>
   </section>
@@ -163,16 +164,19 @@
 
 <footer>
   <div class="container footer-row">
-    <p>© Centro Rápido Cabañas · C. San Adolfo, 2, Poniente Sur, 14005 Córdoba<br><span style="color:var(--ink-muted)">Web informativa. Para reservas o consultas, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: textos, fotos, servicios y logo se pueden adaptar.</span></span></p>
+    <p>© Centro Rápido Cabañas · C. San Adolfo, 2, Poniente Sur, 14005 Córdoba<br><span>Web informativa. Para cualquier consulta, contacta directamente por teléfono o WhatsApp.<span class="template-note">Plantilla de ejemplo editable: se pueden adaptar textos, servicios y logo, y añadir fotos.</span></span></p>
     <div class="footer-links">
       <a href="tel:+34957232930">Llamar</a>
-      <a href="https://wa.me/34957232930" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://www.google.com/maps/search/?api=1&query=Centro%20R%C3%A1pido%20Caba%C3%B1as%2C%20C.%20San%20Adolfo%2C%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener">Cómo llegar</a>
+      <a href="https://wa.me/34957232930" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20R%C3%A1pido%20Caba%C3%B1as%2C%20C.%20San%20Adolfo%2C%202%2C%20Poniente%20Sur%2C%2014005%20C%C3%B3rdoba" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
     </div>
   </div>
 </footer>
 
-<a class="mobile-cta" href="https://wa.me/34957232930" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+<div class="mobile-cta" role="group" aria-label="Contacto rápido">
+  <a class="cta-call" href="tel:+34957232930">Llamar</a>
+  <a class="cta-wa" href="https://wa.me/34957232930" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+</div>
 <script src="script.js"></script>
 </body>
 </html>
