@@ -1,0 +1,43 @@
+/* Módulo 1 · Cartel de feria · Bar 3T */
+:root{
+  --bg:#fff4db;--ink:#191714;--accent:#c33f16;--soft:#ffd66b;--line:#191714;
+  --display:'Bricolage Grotesque', sans-serif;--body:'DM Sans', sans-serif;--mono:'IBM Plex Mono', monospace;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{width:min(100% - 2.5rem,1100px);margin-inline:auto}
+h1{text-wrap:balance;overflow-wrap:anywhere;hyphens:auto}
+p{max-width:68ch;overflow-wrap:break-word}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{color:var(--accent)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--bg);padding:.6rem 1rem;z-index:10}
+.skip-link:focus{left:1rem;top:1rem}
+.eyebrow{font-family:var(--mono);font-size:.8rem;letter-spacing:.05em;text-transform:uppercase;margin:0 0 .4rem;color:var(--accent)}
+.intro{margin:0 0 .5rem}
+.addr,.phone{margin:.15rem 0}
+.num{font-variant-numeric:tabular-nums}
+.reviews-note{font-family:var(--mono);font-size:.78rem;opacity:.85;margin:.8rem 0 0}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;align-items:stretch;margin-top:1.5rem}
+.btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.35rem;font-family:var(--mono);font-size:.92rem;font-weight:500;text-decoration:none;border:1px solid var(--ink);transition:background-color .18s ease,color .18s ease,transform .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-sub{font-size:.76rem;opacity:.85;margin-top:.1rem}
+.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn-primary:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--bg)}
+.textlink{text-decoration:underline;text-underline-offset:.2em}
+.scene{flex:1}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+
+.cartel{padding:clamp(1.2rem,4vw,2.5rem) 0}
+.cartel-sheet{position:relative;overflow:hidden;border:2px solid var(--ink);border-top:12px solid var(--accent);padding:clamp(1.8rem,5vw,3.4rem) clamp(1.3rem,4vw,3rem);min-height:min(78svh,620px);display:flex;align-items:center}
+.slant{position:absolute;right:-15%;top:-25%;width:48%;height:150%;background:var(--soft);transform:rotate(16deg)}
+.cartel-ink{position:relative;z-index:1;max-width:24ch}
+.cartel h1{font-family:var(--display);font-weight:800;font-size:clamp(2.9rem,9vw,5.8rem);line-height:.92;letter-spacing:-.04em;margin:.4rem 0 1rem}
+.cartel .phone{margin:.4rem 0 1.6rem}
+
