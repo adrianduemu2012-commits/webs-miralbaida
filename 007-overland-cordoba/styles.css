@@ -9,7 +9,7 @@
   --line-strong: rgba(47,42,40,.22);
   --accent: #cdb8a3;
   --accent-2: #f3ece6;
-  --accent-deep: #8f7666;
+  --accent-deep: #3a332d;
   --primary-fg: var(--accent-deep);
   --radius: 18px;
   --shadow: 0 10px 30px rgba(47,42,40,.06);
@@ -216,18 +216,18 @@ h1 em{font-style:normal;color:var(--accent-deep);display:block}
 .hero-card::before{content:"";display:block;height:8px;background:repeating-linear-gradient(135deg,var(--accent) 0 8px,var(--accent-2) 8px 16px);border-bottom:1px solid var(--ink)}
 .hero-card-top{border-bottom:1px dashed var(--line-strong);padding:20px 24px;margin:0;align-items:center}
 .hero-card .big-mark{width:126px;height:68px;border-radius:2px;background:var(--accent-2);border:1px solid var(--line);padding:5px}
-.hero-card .badge{background:var(--paper);border:1px solid var(--ink);border-radius:2px;padding:5px 9px;font-family:var(--mono);font-size:10px;letter-spacing:.06em;line-height:1.4}
+.hero-card .badge{background:var(--paper);border:1px solid var(--ink);border-radius:2px;padding:5px 9px;font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;line-height:1.4}
 .info-list{gap:0;padding:6px 24px 14px}
 .info-list li{padding:13px 0;border-top:1px dashed var(--line-strong);gap:12px;font-size:14.5px;line-height:1.55}
 .info-list li:first-child{border-top:0}
 .info-list .ico{width:30px;height:30px;border-radius:2px;background:transparent;border:1px solid var(--ink);flex:0 0 30px}
 .info-list .ico svg{width:16px;height:16px}
-.info-list strong{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:3px}
+.info-list strong{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-muted);margin-bottom:3px}
 
 .local-strip{background:var(--paper-2);border-bottom:1px solid var(--ink);padding:15px 0}
 .local-strip p{font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
 .local-strip .chips{gap:8px}
-.chip{background:var(--accent-2);border:1px solid var(--line-strong);border-radius:2px;padding:5px 10px;font-family:var(--mono);font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
+.chip{background:var(--accent-2);border:1px solid var(--line-strong);border-radius:2px;padding:5px 10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--ink)}
 
 .section{padding:82px 0}
 .section-alt{background:var(--paper-2);border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
@@ -235,7 +235,7 @@ h1 em{font-style:normal;color:var(--accent-deep);display:block}
 .section-head h2{font-family:var(--display);font-weight:800;font-size:clamp(32px,4.4vw,54px);line-height:.98;letter-spacing:-.015em;text-transform:uppercase}
 .section-head h2 em{font-style:normal;color:var(--accent-deep)}
 .section-head p{font-size:16.5px;max-width:60ch}
-.services-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.services-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .service{background:var(--paper-2);border:1px solid var(--ink);border-radius:3px;padding:22px 20px 24px;position:relative}
 .service::before{content:"";display:block;width:26px;height:4px;background:var(--accent);margin-bottom:18px}
 .service:hover{translate:0 -3px;box-shadow:4px 4px 0 var(--accent)}
@@ -260,7 +260,7 @@ h1 em{font-style:normal;color:var(--accent-deep);display:block}
 .contact-card h2 em{font-style:normal;color:var(--accent-deep)}
 .contact-card>p{font-size:16px}
 .contact-details li{border-top:1px dashed var(--line-strong)}
-.contact-details b{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em}
+.contact-details b{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em}
 .map-card{background:var(--accent-2);border:1px solid var(--ink);border-radius:3px;padding:28px;gap:20px}
 .map-card .big{font-family:var(--display);font-weight:800;font-size:32px;line-height:1.02;text-transform:uppercase;letter-spacing:-.015em}
 .map-card p{font-size:15px}
@@ -277,6 +277,7 @@ footer{border-top:2px solid var(--ink);padding:26px 0 36px}
 
 @media (max-width: 980px){
   .hero-grid{grid-template-columns:1fr;gap:34px}
+  .services-grid{grid-template-columns:1fr}
   .about-wrap{grid-template-columns:1fr}
   .service::before{margin-bottom:14px}
 }
