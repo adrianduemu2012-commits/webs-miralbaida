@@ -296,3 +296,8 @@ footer{border-top:1px solid var(--line);text-align:center}
   .skip-link,.btn,.service,.site-header,.map-placeholder,.hero-card,.point,.chip,.nav-links .nav-phone{transition:none!important;animation:none!important}
   .service:hover,.btn:hover,.point:hover{translate:none!important;transform:none!important;rotate:none!important;box-shadow:inherit!important}
 }
+
+/* Apilado garantizado en móvil y tablet: contacto y ubicación nunca se parten en 2 columnas */
+@media (max-width: 980px){
+  .hero-grid,.about-wrap,.contact-wrap{grid-template-columns:minmax(0,1fr)}
+}
