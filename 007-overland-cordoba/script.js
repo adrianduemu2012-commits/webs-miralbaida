@@ -81,9 +81,10 @@
   onScroll();
 })();
 
-/* Piloto 07 · MotionSites «Plano de taller vivo»: scroll ligado en ambos sentidos */
+/* Piloto 07 · MotionSites «Plano de taller vivo»: visible en móvil, tablet y escritorio */
 (() => {
   const reduceMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const clamp = (v, min, max) => Math.min(max, Math.max(min, v));
 
   // 1) Titulares h2 ensamblados palabra a palabra (conserva <em> y color de acento)
@@ -118,7 +119,7 @@
   };
   document.querySelectorAll('.section-head h2, .about-panel h2, .contact-card h2').forEach(splitHeading);
 
-  // 2) Párrafo que se ilumina palabra a palabra (técnica 10)
+  // 2) Párrafo que se ilumina palabra a palabra en cualquier pantalla (técnica 10)
   const sr = document.querySelector('.ms-sr');
   let srSpans = [];
   if (sr && !sr.dataset.msSrDone) {
@@ -147,6 +148,7 @@
   // 3) Elementos ligados al scroll
   const ghost = document.querySelector('.ms-ghost');
   const hero = document.querySelector('.hero');
+  const heroCard = document.querySelector('.hero-card');
   const strip = document.querySelector('.local-strip');
   const rails = strip ? Array.from(strip.querySelectorAll('.ms-rail')) : [];
   const setWidths = new WeakMap();
@@ -162,10 +164,23 @@
   const cards = grid ? Array.from(grid.querySelectorAll('.service')) : [];
   const header = document.querySelector('.site-header');
 
+  // Foco que sigue al puntero solo en dispositivos con ratón (CSS oculta el halo en táctil)
+  if (grid) {
+    grid.addEventListener('pointermove', (e) => {
+      if (!finePointer.matches || reduceMQ.matches || e.pointerType === 'touch') return;
+      const card = e.target && e.target.closest ? e.target.closest('.service') : null;
+      if (!card) return;
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left).toFixed(0) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top).toFixed(0) + 'px');
+    }, { passive: true });
+  }
+
   const resetMotion = () => {
     rails.forEach((row) => { row.style.transform = ''; });
     srSpans.forEach((s) => { s.style.opacity = ''; });
-    cards.forEach((c) => { c.style.scale = ''; });
+    cards.forEach((c) => { c.style.scale = ''; c.style.setProperty('--card-drift', '0px'); });
+    if (heroCard) heroCard.style.setProperty('--hero-card-y', '0px');
     if (ghost) ghost.style.transform = '';
   };
 
@@ -174,35 +189,41 @@
     ticking = false;
     const vh = window.innerHeight || 800;
     const y = window.scrollY || window.pageYOffset || 0;
+    const isDesktop = window.innerWidth > 980;
     if (header) header.classList.toggle('ms-scrolled', y > 16);
     if (reduceMQ.matches) return;
 
-    // Wordmark fantasma: parallax vertical + deriva horizontal suave dentro del hero
+    // Wordmark fantasma: deriva clara en horizontal y vertical al bajar/subir (móvil y escritorio)
     if (ghost && hero) {
       const hr = hero.getBoundingClientRect();
       if (hr.bottom > 0 && hr.top < vh) {
-        const gx = clamp(-y * 0.06, -56, 0);
-        const gy = y * 0.22;
+        const gx = clamp(-y * 0.14, -150, 0);
+        const gy = y * 0.28;
         ghost.style.transform = `translate3d(calc(-50% + ${gx.toFixed(1)}px), ${gy.toFixed(1)}px, 0)`;
       }
     }
 
-    // Cintas opuestas: se desplazan al bajar y revierten al subir, sin cortes
+    // Tarjeta de datos del hero con paralaje propio en escritorio (0 en móvil para no solapar textos)
+    if (heroCard) {
+      const cy = isDesktop ? clamp(-y * 0.085, -48, 0) : 0;
+      heroCard.style.setProperty('--hero-card-y', cy.toFixed(1) + 'px');
+    }
+
+    // Cintas opuestas a velocidades distintas: se desplazan al bajar y revierten al subir
     if (strip && rails.length) {
       const srRect = strip.getBoundingClientRect();
       if (srRect.bottom > -200 && srRect.top < vh + 200) {
-        const offset = (vh - srRect.top) * 0.45;
         rails.forEach((row) => {
-          const dir = parseFloat(row.dataset.dir || '1');
+          const speed = parseFloat(row.dataset.speed || '0.5');
           const setW = setWidths.get(row) || 1;
-          const norm = ((offset % setW) + setW) % setW;
-          const x = dir > 0 ? (-setW + norm) : (-setW - norm);
+          const offset = (vh - srRect.top) * speed;
+          const x = -setW + (((offset % setW) + setW) % setW);
           row.style.transform = `translate3d(${x.toFixed(2)}px,0,0)`;
         });
       }
     }
 
-    // Iluminación palabra a palabra según posición de lectura
+    // Iluminación palabra a palabra según posición de lectura (todos los dispositivos)
     if (sr && srSpans.length) {
       const r = sr.getBoundingClientRect();
       if (r.bottom > -80 && r.top < vh + 80) {
@@ -216,22 +237,35 @@
       }
     }
 
-    // Láminas apiladas en móvil (técnica 5: escala 1 - (n-1-i)*0.03)
-    if (grid && cards.length && window.innerWidth <= 980) {
+    if (grid && cards.length) {
       const gr = grid.getBoundingClientRect();
-      if (gr.bottom > 0 && gr.top < vh) {
-        const n = cards.length;
-        const tops = cards.map((c) => c.getBoundingClientRect().top);
-        const heights = cards.map((c) => c.offsetHeight || 1);
-        cards.forEach((card, i) => {
-          const depth = n - 1 - i;
-          if (depth <= 0) { card.style.scale = '1'; return; }
-          const stickTop = 86 + i * 14;
-          const nextTop = tops[i + 1];
-          const t = clamp((stickTop + heights[i] - nextTop) / heights[i], 0, 1);
-          const target = 1 - depth * 0.03;
-          card.style.scale = (1 + (target - 1) * t).toFixed(4);
-        });
+      if (gr.bottom > -120 && gr.top < vh + 120) {
+        if (isDesktop) {
+          // Columnas contrapuestas en escritorio: las laterales derivan frente a la central
+          const gc = gr.top + gr.height / 2;
+          const d = (gc - vh / 2) * 0.085;
+          cards.forEach((card, i) => {
+            const val = i % 2 === 0 ? d : -d * 0.45;
+            card.style.setProperty('--card-drift', val.toFixed(1) + 'px');
+            card.style.scale = '';
+          });
+        } else {
+          // Láminas apiladas en móvil/tablet (técnica 5: 1 - (n-1-i)*0.03)
+          cards.forEach((c) => c.style.setProperty('--card-drift', '0px'));
+          const n = cards.length;
+          const tops = cards.map((c) => c.getBoundingClientRect().top);
+          const heights = cards.map((c) => c.offsetHeight || 1);
+          cards.forEach((card, i) => {
+            const depth = n - 1 - i;
+            if (depth <= 0) { card.style.scale = '1'; return; }
+            const stickTop = 86 + i * 14;
+            const t = clamp((stickTop + heights[i] - tops[i + 1]) / heights[i], 0, 1);
+            const target = 1 - depth * 0.03;
+            card.style.scale = (1 + (target - 1) * t).toFixed(4);
+          });
+        }
+      } else if (isDesktop) {
+        cards.forEach((card) => card.style.setProperty('--card-drift', '0px'));
       }
     }
   };

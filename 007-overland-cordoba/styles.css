@@ -341,7 +341,7 @@ h1 .ml,h1 em.ml{display:block}
 /* Wordmark fantasma de contorno + regla de corte inferior en la retícula del hero */
 .ms-ghost{position:absolute;left:50%;top:clamp(18px,5vw,64px);z-index:0;pointer-events:none;user-select:none;
   font-family:var(--display);font-weight:900;font-size:clamp(84px,19vw,272px);line-height:.85;letter-spacing:-.03em;
-  text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(58,51,45,.15);
+  text-transform:uppercase;white-space:nowrap;color:transparent;-webkit-text-stroke:1.5px rgba(58,51,45,.16);
   transform:translate3d(-50%,0,0)}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;pointer-events:none;z-index:1;
   background:repeating-linear-gradient(90deg,var(--line-strong) 0 1px,transparent 1px 14px),
@@ -367,15 +367,15 @@ h1 .ml,h1 em.ml{display:block}
 .ms-rail--alt .ms-cross::before,.ms-rail--alt .ms-cross::after{display:none}
 
 /* 3 · Revelados al bajar y subir, más presentes y coherentes */
-.reveal-ready .reveal{opacity:0;transform:translateY(28px);transition:opacity .65s var(--ease-out-expo),transform .75s var(--ease-out-expo)}
+.reveal-ready .reveal{opacity:0;transform:translateY(40px);transition:opacity .7s var(--ease-out-expo),transform .85s var(--ease-out-expo)}
 .reveal-ready .reveal.visible{opacity:1;transform:translateY(0)}
-.reveal-ready .d1{transition-delay:.08s}.reveal-ready .d2{transition-delay:.16s}.reveal-ready .d3{transition-delay:.24s}.reveal-ready .d4{transition-delay:.32s}
+.reveal-ready .d1{transition-delay:.1s}.reveal-ready .d2{transition-delay:.2s}.reveal-ready .d3{transition-delay:.3s}.reveal-ready .d4{transition-delay:.4s}
 .js-ready .hw{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em .12em .16em;margin:-.1em -.12em -.16em}
-.js-ready .hwi{display:block;transform:translateY(115%);transition:transform .8s var(--ease-out-expo);transition-delay:calc(.1s + var(--wi,0)*55ms)}
+.js-ready .hwi{display:block;transform:translateY(118%);transition:transform .9s var(--ease-out-expo);transition-delay:calc(.12s + var(--wi,0)*65ms)}
 .js-ready .reveal.visible .hwi{transform:translateY(0)}
 
 /* 4 · Párrafo que se ilumina palabra a palabra con el scroll (técnica 10) */
-.about-panel .ms-sr{font-family:var(--body);font-size:clamp(20px,2.4vw,27px);font-weight:600;line-height:1.42;
+.about-panel .ms-sr{font-family:var(--body);font-size:clamp(21px,2.5vw,30px);font-weight:600;line-height:1.42;
   letter-spacing:-.01em;color:var(--ink-soft);text-transform:none}
 .ms-sr .sp{opacity:1}
 .ms-sr .hl{color:var(--ink);text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
@@ -391,6 +391,21 @@ h1 .ml,h1 em.ml{display:block}
   .services-grid{grid-template-columns:minmax(0,1fr);gap:20px;padding-bottom:8px}
   .service{position:sticky;top:calc(86px + var(--i,0)*14px);background:var(--paper-2);z-index:calc(2 + var(--i,0));
     box-shadow:0 -16px 28px -20px rgba(47,42,40,.35),5px 5px 0 var(--accent);transform-origin:top center}
+}
+
+/* 5b · Parallax de escritorio y foco de ratón (sin estados hover pegados en táctil) */
+@media (min-width:981px){
+  .hero-card{translate:0 var(--hero-card-y,0px)}
+  .service{translate:0 var(--card-drift,0px)}
+  .reveal-ready .service.reveal{transition:opacity .7s var(--ease-out-expo),transform .85s var(--ease-out-expo),scale .35s var(--ease-out-expo),box-shadow .35s var(--ease-out-expo)}
+  .service:hover{translate:0 var(--card-drift,0px);scale:1.025;box-shadow:0 22px 38px -20px rgba(47,42,40,.28),5px 5px 0 var(--accent)}
+}
+@media (hover:hover) and (pointer:fine){
+  .service h3,.service p{position:relative;z-index:1}
+  .service::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;z-index:0;
+    background:radial-gradient(240px circle at var(--mx,50%) var(--my,50%),rgba(201,178,154,.34),transparent 72%);
+    transition:opacity .3s ease}
+  .service:hover::after{opacity:1}
 }
 
 /* 6 · Botones: primario en tinta (contraste 13.4:1) + chip flecha + relleno arena + sello al pulsar */
@@ -445,6 +460,7 @@ h1 .ml,h1 em.ml{display:block}
   .ms-ghost{transform:translate3d(-50%,0,0)!important}
   .ms-sr .sp{opacity:1!important}
   .service{scale:none!important}
+  .hero-card,.service{translate:none!important}
   .btn-primary::after{display:none}
   .btn-primary:hover,.btn-primary:focus-visible{background:var(--ink);color:var(--paper);transform:none;box-shadow:4px 4px 0 var(--accent)}
   .btn:active,.mobile-cta a:active{transform:none;box-shadow:4px 4px 0 var(--accent)}
